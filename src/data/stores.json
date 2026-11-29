@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-11-28",
+  "hentet": "2026-11-29",
   "land": {
     "NO": [
       {
@@ -883,7 +883,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 4.6,
+            "verdi": 3.1,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/blivakker-trumf"
           }
@@ -1043,7 +1043,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.2,
+            "verdi": 3.1,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/trumfbubbleroom"
           },
@@ -1653,7 +1653,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 11.7,
+            "verdi": 5.4,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/drommerom-trumf"
           }
@@ -2358,7 +2358,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 7.8,
+            "verdi": 4.6,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/floyd-trumf"
           },
@@ -2774,7 +2774,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 9.3,
+            "verdi": 5.4,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/gullfunn-trumf"
           },
@@ -4267,7 +4267,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 7,
+            "verdi": 3.9,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/lyko-trumf"
           },
@@ -5512,7 +5512,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 9.3,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/trumfpolarn-o-pyretno"
           },
@@ -9741,7 +9741,7 @@
         ],
         "satser": {
           "klarna-se": {
-            "verdi": 4.5,
+            "verdi": 3.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/c6346a5a-6954-4322-9334-24d5a0eaebce/diesel/pay-with-klarna/"
           }
@@ -16312,7 +16312,7 @@
         ],
         "satser": {
           "klarna-se": {
-            "verdi": 4.5,
+            "verdi": 3.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/d84efa32-ed98-4732-90c9-2bc00a20969d/twinset/pay-with-klarna/"
           }
