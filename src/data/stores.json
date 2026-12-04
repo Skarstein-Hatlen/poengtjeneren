@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-03",
+  "hentet": "2026-12-04",
   "land": {
     "NO": [
       {
@@ -201,21 +201,6 @@
           }
         },
         "logo": "/logos/NO/aktivvinter.webp"
-      },
-      {
-        "id": "amisol",
-        "navn": "Amisol",
-        "kategorier": [
-          "reise"
-        ],
-        "satser": {
-          "trumf": {
-            "verdi": 2.3,
-            "opptil": false,
-            "kilde": "https://trumfnetthandel.no/cashback/amisol-trumfs"
-          }
-        },
-        "logo": "/logos/NO/amisol.webp"
       },
       {
         "id": "antonioli",
@@ -1093,21 +1078,6 @@
         }
       },
       {
-        "id": "campanyon",
-        "navn": "Campanyon",
-        "kategorier": [
-          "reise"
-        ],
-        "satser": {
-          "trumf": {
-            "verdi": 5.4,
-            "opptil": false,
-            "kilde": "https://trumfnetthandel.no/cashback/campanyon-trumf"
-          }
-        },
-        "logo": "/logos/NO/campanyon.webp"
-      },
-      {
         "id": "camper",
         "navn": "Camper",
         "kategorier": [
@@ -1190,7 +1160,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 7.8,
+            "verdi": 4.6,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/christiania-glasmagasintrumf"
           }
@@ -1647,7 +1617,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.2,
+            "verdi": 3.1,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/dyson-trumf"
           },
@@ -1922,6 +1892,22 @@
         },
         "domene": "elon.no",
         "logo": "/logos/NO/elon.webp"
+      },
+      {
+        "id": "emiratesairlines",
+        "navn": "Emirates Airlines",
+        "kategorier": [
+          "reise"
+        ],
+        "satser": {
+          "klarna": {
+            "verdi": 1.5,
+            "opptil": false,
+            "kilde": "https://www.klarna.com/no/store/8024464b-2dd0-418a-a4b7-bd408317652d/emirates-airlines/pay-with-klarna/"
+          }
+        },
+        "domene": "emirates.com",
+        "logo": "/logos/NO/emiratesairlines.webp"
       },
       {
         "id": "emp",
@@ -2420,7 +2406,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 7.8,
+            "verdi": 4.6,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/framsport-trumf"
           },
@@ -2540,7 +2526,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 9.3,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/getyourguide-trumf"
           },
@@ -3387,7 +3373,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.2,
+            "verdi": 4.6,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/junkyard-trumf"
           }
@@ -3555,7 +3541,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 4.6,
+            "verdi": 3.1,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/kjell-and-co-trumf"
           }
@@ -5242,7 +5228,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.2,
+            "verdi": 2.3,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/philips-home-applicances-trumf"
           },
@@ -5263,7 +5249,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 9.3,
+            "verdi": 5.4,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/philips-hue-trumf"
           },
@@ -5509,7 +5495,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 7.8,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/trumfradissonhotels"
           }
@@ -5939,7 +5925,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 14,
+            "verdi": 9.3,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/siemens-trumf"
           },
@@ -5989,7 +5975,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 3.9,
+            "verdi": 3.1,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/skeidar-trumf"
           },
@@ -9764,6 +9750,22 @@
         },
         "domene": "elon.se",
         "logo": "/logos/SE/elon.webp"
+      },
+      {
+        "id": "emiratesairlines",
+        "navn": "Emirates Airlines",
+        "kategorier": [
+          "reise"
+        ],
+        "satser": {
+          "klarna-se": {
+            "verdi": 1.5,
+            "opptil": false,
+            "kilde": "https://www.klarna.com/se/store/840f4677-ea12-40f8-a6b5-8be33db17313/emirates-airlines/pay-with-klarna/"
+          }
+        },
+        "domene": "emirates.com",
+        "logo": "/logos/SE/emiratesairlines.webp"
       },
       {
         "id": "empshop",
@@ -16349,6 +16351,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/xplora/019889d2-742e-7319-a547-5cd24be9ba52"
           },
           "klarna-se": {
@@ -17925,6 +17931,22 @@
         "logo": "/logos/DK/ellos.webp"
       },
       {
+        "id": "emiratesairlines",
+        "navn": "Emirates Airlines",
+        "kategorier": [
+          "reise"
+        ],
+        "satser": {
+          "klarna-dk": {
+            "verdi": 1.5,
+            "opptil": false,
+            "kilde": "https://www.klarna.com/dk/store/3012a757-ba67-470e-ad15-0768f58a599c/emirates-airlines/pay-with-klarna/"
+          }
+        },
+        "domene": "emirates.com",
+        "logo": "/logos/DK/emiratesairlines.webp"
+      },
+      {
         "id": "empshop",
         "navn": "EMP-Shop",
         "kategorier": [
@@ -18474,6 +18496,21 @@
         },
         "domene": "hm.com",
         "logo": "/logos/DK/hm.webp"
+      },
+      {
+        "id": "haglofs",
+        "navn": "Haglöfs",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "sas-online-shopping-dk": {
+            "verdi": 25,
+            "opptil": false,
+            "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/haglofs/018f1a0b-1749-708d-bbec-9aa03594b3b0"
+          }
+        },
+        "logo": "/logos/DK/haglofs.webp"
       },
       {
         "id": "hairlust",
@@ -20651,22 +20688,6 @@
           }
         },
         "logo": "/logos/DK/reebok.webp"
-      },
-      {
-        "id": "refurbed",
-        "navn": "refurbed",
-        "kategorier": [
-          "elektronikk"
-        ],
-        "satser": {
-          "klarna-dk": {
-            "verdi": 1,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/dk/store/86a39aa6-5560-45d2-9f11-b0c22e202825/refurbed/pay-with-klarna/"
-          }
-        },
-        "domene": "refurbed.de",
-        "logo": "/logos/DK/refurbed.webp"
       },
       {
         "id": "revolutionrace",
