@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-04",
+  "hentet": "2026-12-05",
   "land": {
     "NO": [
       {
@@ -398,22 +398,16 @@
         "id": "autodoc",
         "navn": "Autodoc",
         "kategorier": [
-          "hjem",
           "sport"
         ],
         "satser": {
-          "trumf": {
-            "verdi": 6.2,
-            "opptil": false,
-            "kilde": "https://trumfnetthandel.no/cashback/autodoc-trumf"
-          },
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/autodoc/01896310-e823-72b0-8d74-6b3da56a30e3"
           }
         },
-        "logo": "/logos/NO/autodoc.webp"
+        "logo": "/logos/DK/autodoc.webp"
       },
       {
         "id": "autodude",
@@ -606,7 +600,7 @@
             "kilde": "https://trumfnetthandel.no/cashback/bakeren-og-kokken-trumf"
           },
           "sas-online-shopping": {
-            "verdi": 25,
+            "verdi": 15,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/bagaren-och-kocken/01896309-7c76-7237-921c-5ddc4d54199c"
           }
@@ -1819,7 +1813,7 @@
             "kilde": "https://trumfnetthandel.no/cashback/elektroimportoren-trumf"
           },
           "sas-online-shopping": {
-            "verdi": 25,
+            "verdi": 15,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/elektroimportøren.no/0189630d-f2db-71f5-ba8d-da548207ca78"
           }
@@ -3506,7 +3500,7 @@
             "kilde": "https://trumfnetthandel.no/cashback/kitchentimetrumf"
           },
           "sas-online-shopping": {
-            "verdi": 25,
+            "verdi": 15,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/kitchentime/01896309-8d97-726b-baed-35342a0d0149"
           }
@@ -3526,7 +3520,7 @@
             "kilde": "https://trumfnetthandel.no/cashback/kitchn-trumf"
           },
           "sas-online-shopping": {
-            "verdi": 25,
+            "verdi": 15,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/kitchn-norge/01896312-734c-72c1-9980-4a5923b4462d"
           }
@@ -5765,22 +5759,6 @@
         "logo": "/logos/NO/scandichotels.webp"
       },
       {
-        "id": "scarosso",
-        "navn": "Scarosso",
-        "kategorier": [
-          "mote"
-        ],
-        "satser": {
-          "klarna": {
-            "verdi": 3,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/no/store/1ef30411-3642-470a-8ad1-aefbd27a9e85/scarosso/pay-with-klarna/"
-          }
-        },
-        "domene": "scarosso.com",
-        "logo": "/logos/NO/scarosso.webp"
-      },
-      {
         "id": "selected",
         "navn": "Selected",
         "kategorier": [
@@ -5980,7 +5958,7 @@
             "kilde": "https://trumfnetthandel.no/cashback/skeidar-trumf"
           },
           "sas-online-shopping": {
-            "verdi": 25,
+            "verdi": 15,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/skeidar/019cd736-905a-7300-8d5d-ae68b2a4bb95"
           }
@@ -6328,7 +6306,7 @@
             "kilde": "https://trumfnetthandel.no/cashback/staypro-trumf"
           },
           "sas-online-shopping": {
-            "verdi": 20,
+            "verdi": 15,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/staypro/0189630c-f505-7383-a3ca-f070bfb00deb"
           }
@@ -7444,7 +7422,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 9.9,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/youwish"
           },
@@ -8091,7 +8069,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/autodoc--webgains/01896310-e823-72b0-8d74-6b3da56a30e3"
           }
         },
-        "logo": "/logos/NO/autodoc.webp"
+        "logo": "/logos/DK/autodoc.webp"
       },
       {
         "id": "autodude",
@@ -8233,7 +8211,7 @@
         ],
         "satser": {
           "sas-online-shopping-se": {
-            "verdi": 25,
+            "verdi": 15,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/bagaren-och-kocken/01896309-7c76-7237-921c-5ddc4d54199c"
           }
@@ -8757,21 +8735,6 @@
           }
         },
         "logo": "/logos/SE/bottlehero.webp"
-      },
-      {
-        "id": "boxningsshopen",
-        "navn": "Boxningsshopen",
-        "kategorier": [
-          "sport"
-        ],
-        "satser": {
-          "sas-online-shopping-se": {
-            "verdi": 50,
-            "opptil": false,
-            "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/boxningsshopen/0197a71a-11f8-7141-b8b9-6a7370bc8cc6"
-          }
-        },
-        "logo": "/logos/SE/boxningsshopen.webp"
       },
       {
         "id": "bozetto",
@@ -9651,8 +9614,12 @@
         ],
         "satser": {
           "sas-online-shopping-se": {
-            "verdi": 50,
+            "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/efva-attling/01896308-d3ef-7121-ad09-3d72c77b2715"
           },
           "klarna-se": {
@@ -11642,7 +11609,7 @@
         ],
         "satser": {
           "sas-online-shopping-se": {
-            "verdi": 25,
+            "verdi": 15,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/kitchentime/01896309-8d97-726b-baed-35342a0d0149"
           }
@@ -12548,7 +12515,7 @@
         ],
         "satser": {
           "sas-online-shopping-se": {
-            "verdi": 25,
+            "verdi": 15,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/meds.se/01896312-5fea-70f5-a8eb-a65be3342068"
           }
@@ -13110,21 +13077,6 @@
           }
         },
         "logo": "/logos/NO/northtrampoline.webp"
-      },
-      {
-        "id": "northmans",
-        "navn": "Northmans",
-        "kategorier": [
-          "hjem"
-        ],
-        "satser": {
-          "sas-online-shopping-se": {
-            "verdi": 25,
-            "opptil": false,
-            "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/northmans/0189630d-c4b8-70de-9fb6-85e1bf082df3"
-          }
-        },
-        "logo": "/logos/SE/northmans.webp"
       },
       {
         "id": "nortvi",
@@ -13738,7 +13690,7 @@
         ],
         "satser": {
           "sas-online-shopping-se": {
-            "verdi": 15,
+            "verdi": 10,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/proffsmagasinet/0189630c-d13f-7237-8539-66a89cc7cc33"
           }
@@ -14892,10 +14844,29 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/sportkost.se/0189630f-bd89-7053-bb79-aaf56b369a85"
           }
         },
         "logo": "/logos/SE/sportkost.webp"
+      },
+      {
+        "id": "sportproffsen",
+        "navn": "Sportproffsen",
+        "kategorier": [
+          "sport"
+        ],
+        "satser": {
+          "sas-online-shopping-se": {
+            "verdi": 25,
+            "opptil": false,
+            "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/sportproffsen/01896310-3066-7006-b6d5-6d1beb38cfca"
+          }
+        },
+        "logo": "/logos/SE/sportproffsen.webp"
       },
       {
         "id": "sportshopen",
@@ -15379,21 +15350,6 @@
         "logo": "/logos/SE/teknikdelar.webp"
       },
       {
-        "id": "teknikproffset",
-        "navn": "Teknikproffset",
-        "kategorier": [
-          "elektronikk"
-        ],
-        "satser": {
-          "sas-online-shopping-se": {
-            "verdi": 10,
-            "opptil": false,
-            "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/teknikproffset/01961a62-9a83-70c2-bd98-c3593a48f151"
-          }
-        },
-        "logo": "/logos/SE/teknikproffset.webp"
-      },
-      {
         "id": "tempur",
         "navn": "Tempur",
         "kategorier": [
@@ -15451,19 +15407,6 @@
           }
         },
         "logo": "/logos/SE/tennisxpert.webp"
-      },
-      {
-        "id": "theperfumebrand",
-        "navn": "The Perfume Brand",
-        "kategorier": [],
-        "satser": {
-          "sas-online-shopping-se": {
-            "verdi": 50,
-            "opptil": false,
-            "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/the-perfume-brand/019f4b17-a307-73b6-bb20-384bc9b4cb2d"
-          }
-        },
-        "logo": "/logos/SE/theperfumebrand.webp"
       },
       {
         "id": "tigerofsweden",
@@ -16291,19 +16234,6 @@
         "logo": "/logos/SE/wobbi.webp"
       },
       {
-        "id": "workoutbrands",
-        "navn": "Workout Brands",
-        "kategorier": [],
-        "satser": {
-          "sas-online-shopping-se": {
-            "verdi": 50,
-            "opptil": false,
-            "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/workout-brands/0197a732-7d22-7195-a1a2-80a799a291a6"
-          }
-        },
-        "logo": "/logos/SE/workoutbrands.webp"
-      },
-      {
         "id": "xlash",
         "navn": "Xlash",
         "kategorier": [
@@ -16711,22 +16641,6 @@
           }
         },
         "logo": "/logos/SE/agoda.webp"
-      },
-      {
-        "id": "agv",
-        "navn": "AGV",
-        "kategorier": [
-          "elektronikk"
-        ],
-        "satser": {
-          "klarna-dk": {
-            "verdi": 3.5,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/dk/store/f247cab2-52b6-420d-a82d-79660ce6678a/agv/pay-with-klarna/"
-          }
-        },
-        "domene": "agv.com",
-        "logo": "/logos/DK/agv.webp"
       },
       {
         "id": "alibaba",
@@ -19013,7 +18927,7 @@
         ],
         "satser": {
           "sas-online-shopping-dk": {
-            "verdi": 25,
+            "verdi": 15,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/kitchentime/01896309-8d97-726b-baed-35342a0d0149"
           }
