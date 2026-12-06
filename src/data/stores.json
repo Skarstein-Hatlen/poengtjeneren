@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-05",
+  "hentet": "2026-12-06",
   "land": {
     "NO": [
       {
@@ -398,16 +398,22 @@
         "id": "autodoc",
         "navn": "Autodoc",
         "kategorier": [
+          "hjem",
           "sport"
         ],
         "satser": {
+          "trumf": {
+            "verdi": 6.2,
+            "opptil": false,
+            "kilde": "https://trumfnetthandel.no/cashback/autodoc-trumf"
+          },
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/autodoc/01896310-e823-72b0-8d74-6b3da56a30e3"
           }
         },
-        "logo": "/logos/DK/autodoc.webp"
+        "logo": "/logos/NO/autodoc.webp"
       },
       {
         "id": "autodude",
@@ -4593,7 +4599,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 9.3,
+            "verdi": 15.6,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/new-balance-trumf"
           },
@@ -5759,6 +5765,22 @@
         "logo": "/logos/NO/scandichotels.webp"
       },
       {
+        "id": "scarosso",
+        "navn": "Scarosso",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "klarna": {
+            "verdi": 3,
+            "opptil": false,
+            "kilde": "https://www.klarna.com/no/store/1ef30411-3642-470a-8ad1-aefbd27a9e85/scarosso/pay-with-klarna/"
+          }
+        },
+        "domene": "scarosso.com",
+        "logo": "/logos/NO/scarosso.webp"
+      },
+      {
         "id": "selected",
         "navn": "Selected",
         "kategorier": [
@@ -6743,21 +6765,6 @@
           }
         },
         "logo": "/logos/NO/trip.webp"
-      },
-      {
-        "id": "tripx",
-        "navn": "TripX",
-        "kategorier": [
-          "reise"
-        ],
-        "satser": {
-          "trumf": {
-            "verdi": 3.9,
-            "opptil": false,
-            "kilde": "https://trumfnetthandel.no/cashback/tripx-trumf"
-          }
-        },
-        "logo": "/logos/NO/tripx.webp"
       },
       {
         "id": "truestory",
@@ -8069,7 +8076,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/autodoc--webgains/01896310-e823-72b0-8d74-6b3da56a30e3"
           }
         },
-        "logo": "/logos/DK/autodoc.webp"
+        "logo": "/logos/NO/autodoc.webp"
       },
       {
         "id": "autodude",
