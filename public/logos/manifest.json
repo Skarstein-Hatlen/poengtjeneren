@@ -1113,7 +1113,7 @@
   "DK/kvalitetskokkenet": "https://images.loyaltykey.com/onlineshopping/shops/images/kUr3EfGcrOtAwk1Dpt2RRwc2L744HFrd8bwfNeHd.png",
   "DK/lauridsenvine": "https://images.loyaltykey.com/onlineshopping/shops/images/jpqBeaiqXCZgPk9ksxfWbpGm9IIzs3LlFwU39J8P.png",
   "DK/lampemesteren": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/15bd0ef9-0c3b-48f9-b6c4-3d559f848a66/7899b8f477df483349f6e54e83434d80",
-  "DK/lego": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/0e6fc485-a102-4e6c-844a-61b7de61dff1/b8c936508144777e222d3935679b007c",
+  "DK/lego": "https://images.loyaltykey.com/onlineshopping/shops/images/6rwQcQ1jxY1BjuJc0rmUzB7dHi2AmKQ0tGrQqp55.png",
   "DK/lensway": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/9e85ad08-b6cb-4303-8fe3-413b75252800/6fe1aaa4b0833b97d1b6339fbdf418ae",
   "DK/lenovo": "https://images.loyaltykey.com/onlineshopping/shops/images/18zYgYUwUXZBLArgMOknBwVhalpkQMc5FAi0yWwE.png",
   "DK/lekmer": "https://images.loyaltykey.com/onlineshopping/shops/images/xSlFhAlVD6yp8s8LkRNBfj3Dzz3cvEmlnI2q4wAM.png",
@@ -2494,5 +2494,7 @@
   "sjekk:https://images.loyaltykey.com/onlineshopping/shops/images/kSHqzYFLtkKqyxYeuACJOLv8YCbuN2z1mZS0NrvM.png": "ja",
   "sok:SE/sportproffsen": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/f3360bd9-2215-4224-868d-52c0d77bd75c/648b6f2ff3eed0fc7c61b38ac01af471",
   "SE/sportproffsen": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/f3360bd9-2215-4224-868d-52c0d77bd75c/648b6f2ff3eed0fc7c61b38ac01af471",
-  "sjekk:https://images.loyaltykey.com/onlineshopping/shops/images/ZKZepLzCWaVBzmiS5obdObkmzzpSN1aXA9Yevt5S.png": "nei"
+  "sjekk:https://images.loyaltykey.com/onlineshopping/shops/images/ZKZepLzCWaVBzmiS5obdObkmzzpSN1aXA9Yevt5S.png": "nei",
+  "sjekk:https://images.loyaltykey.com/onlineshopping/shops/images/6rwQcQ1jxY1BjuJc0rmUzB7dHi2AmKQ0tGrQqp55.png": "ja",
+  "sok:SE/bythjul": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/c819d18a-db34-4001-94d9-59ab740cfd4a/28002d2d9e137491d6e7cb9dee2cd5c6"
 }
