@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-08",
+  "hentet": "2026-12-09",
   "land": {
     "NO": [
       {
@@ -562,7 +562,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.6,
+            "verdi": 3.5,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/bad-trumf"
           },
@@ -1952,21 +1952,6 @@
         },
         "domene": "estore.no",
         "logo": "/logos/NO/estore.webp"
-      },
-      {
-        "id": "etsy",
-        "navn": "Etsy",
-        "kategorier": [
-          "hjem"
-        ],
-        "satser": {
-          "sas-online-shopping": {
-            "verdi": 25,
-            "opptil": false,
-            "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/etsy/01a1b0e6-f166-7385-90d7-fdede72c2d83"
-          }
-        },
-        "logo": "/logos/SE/etsy.webp"
       },
       {
         "id": "eurodel",
@@ -9754,15 +9739,9 @@
         "id": "etsy",
         "navn": "Etsy",
         "kategorier": [
-          "hjem",
           "tjenester"
         ],
         "satser": {
-          "sas-online-shopping-se": {
-            "verdi": 25,
-            "opptil": false,
-            "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/etsy/01a1b0e6-f166-7385-90d7-fdede72c2d83"
-          },
           "klarna-se": {
             "verdi": 2,
             "opptil": true,
@@ -17507,6 +17486,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/early-bird/0189630f-0e15-72f2-b313-bd1836ffe272"
           }
         },
@@ -17701,15 +17684,9 @@
         "id": "etsy",
         "navn": "Etsy",
         "kategorier": [
-          "hjem",
           "tjenester"
         ],
         "satser": {
-          "sas-online-shopping-dk": {
-            "verdi": 25,
-            "opptil": false,
-            "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/etsy/01a1b0e6-f166-7385-90d7-fdede72c2d83"
-          },
           "klarna-dk": {
             "verdi": 2,
             "opptil": true,
@@ -20987,6 +20964,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/special/01909c55-7fb2-7189-8084-7c72f4eb962b"
           }
         },
