@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-09",
+  "hentet": "2026-12-10",
   "land": {
     "NO": [
       {
@@ -1241,8 +1241,14 @@
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/cos/0189630e-0bd3-72c2-a84d-9bc1f40f4a70"
+          },
+          "klarna": {
+            "verdi": 2,
+            "opptil": true,
+            "kilde": "https://www.klarna.com/no/store/3f9b7733-f87d-4aa7-9433-a28a5e248c75/cos/pay-with-klarna/"
           }
         },
+        "domene": "cos.com",
         "logo": "/logos/NO/cos.webp"
       },
       {
@@ -2500,7 +2506,7 @@
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/gina-tricot-ab/0189630a-28d0-70b3-bbe0-1867fcea0f9d"
           },
           "klarna": {
-            "verdi": 3,
+            "verdi": 3.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/no/store/42e1e7c3-4653-4a35-87b5-9c1a6b402527/gina-tricot/pay-with-klarna/"
           }
@@ -2610,14 +2616,8 @@
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/gullfunn-1/01896312-dd43-7392-aab6-2b384ab082d1"
-          },
-          "klarna": {
-            "verdi": 3.5,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/no/store/173d45c6-5798-42ae-b061-e55b053f2765/gullfunn.no/pay-with-klarna/"
           }
         },
-        "domene": "gullfunn.no",
         "logo": "/logos/NO/gullfunn.webp"
       },
       {
@@ -6775,6 +6775,10 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/under-amour/0189630a-c0fe-73f3-8174-eaf25c05c750"
           }
         },
@@ -8984,8 +8988,14 @@
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/cos/0189630e-0bd3-72c2-a84d-9bc1f40f4a70"
+          },
+          "klarna-se": {
+            "verdi": 2,
+            "opptil": true,
+            "kilde": "https://www.klarna.com/se/store/0965de10-b3cb-4384-adfc-e689d1b79269/cos/pay-with-klarna/"
           }
         },
+        "domene": "cos.com",
         "logo": "/logos/SE/cos.webp"
       },
       {
@@ -10068,6 +10078,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/folkhemmet/01a21257-bc58-7f81-b931-c090dccdd54b"
           }
         },
@@ -10279,7 +10293,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/gina-tricot-ab/0189630a-28d0-70b3-bbe0-1867fcea0f9d"
           },
           "klarna-se": {
-            "verdi": 3,
+            "verdi": 3.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/a254a369-dc78-4c77-b894-45f109fdaf45/gina-tricot/pay-with-klarna/"
           }
@@ -11192,7 +11206,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/jd-sports-dk/0189630b-4546-7250-8897-ffc1dfc5b8b1"
           },
           "klarna-se": {
-            "verdi": 2,
+            "verdi": 3,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/62f705e7-0da4-4171-9c4f-fdfd2c9e2d05/jd-sports/pay-with-klarna/"
           }
@@ -15485,6 +15499,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/under-armour/0189630a-c0fe-73f3-8174-eaf25c05c750"
           }
         },
@@ -15504,6 +15522,22 @@
           }
         },
         "logo": "/logos/SE/understatement.webp"
+      },
+      {
+        "id": "uniqlo",
+        "navn": "Uniqlo",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "klarna-se": {
+            "verdi": 1,
+            "opptil": false,
+            "kilde": "https://www.klarna.com/se/store/f1a56022-a84a-462c-97ac-dba56a1ca2bf/uniqlo/pay-with-klarna/"
+          }
+        },
+        "domene": "uniqlo.com",
+        "logo": "/logos/SE/uniqlo.webp"
       },
       {
         "id": "uppercut",
@@ -16640,23 +16674,16 @@
         "id": "autodoc",
         "navn": "Autodoc",
         "kategorier": [
-          "sport",
-          "tjenester"
+          "sport"
         ],
         "satser": {
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/autodoc--webgains/01896310-e823-72b0-8d74-6b3da56a30e3"
-          },
-          "klarna-dk": {
-            "verdi": 3.5,
-            "opptil": true,
-            "kilde": "https://www.klarna.com/dk/store/e7a482d0-6f76-4495-8235-4f41998e575a/autodoc/pay-with-klarna/"
           }
         },
-        "domene": "autodoc.dk",
-        "logo": "/logos/DK/autodoc.webp"
+        "logo": "/logos/NO/autodoc.webp"
       },
       {
         "id": "babysam",
@@ -17206,8 +17233,14 @@
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/cos/0189630e-0bd3-72c2-a84d-9bc1f40f4a70"
+          },
+          "klarna-dk": {
+            "verdi": 2,
+            "opptil": true,
+            "kilde": "https://www.klarna.com/dk/store/19e96bc1-1cb8-4c90-a003-2caa81ccd0f4/cos/pay-with-klarna/"
           }
         },
+        "domene": "cos.com",
         "logo": "/logos/DK/cos.webp"
       },
       {
@@ -18026,7 +18059,7 @@
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/gina-tricot-ab/0189630a-28d0-70b3-bbe0-1867fcea0f9d"
           },
           "klarna-dk": {
-            "verdi": 3,
+            "verdi": 3.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/dk/store/63882e46-70e9-4a7c-8c94-a0e735935e0b/gina-tricot/pay-with-klarna/"
           }
@@ -18607,7 +18640,7 @@
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/jd-sports-dk/0189630b-4546-7250-8897-ffc1dfc5b8b1"
           },
           "klarna-dk": {
-            "verdi": 2,
+            "verdi": 3,
             "opptil": false,
             "kilde": "https://www.klarna.com/dk/store/bc4859c2-7b1c-4301-801f-fa2cca6de646/jd-sports/pay-with-klarna/"
           }
@@ -21355,6 +21388,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/under-armour/0189630a-c0fe-73f3-8174-eaf25c05c750"
           }
         },
@@ -21374,6 +21411,22 @@
           }
         },
         "logo": "/logos/DK/understatement.webp"
+      },
+      {
+        "id": "uniqlo",
+        "navn": "Uniqlo",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "klarna-dk": {
+            "verdi": 1,
+            "opptil": false,
+            "kilde": "https://www.klarna.com/dk/store/6c70891b-ab0d-49a3-a065-cb3a98ca89be/uniqlo/pay-with-klarna/"
+          }
+        },
+        "domene": "uniqlo.com",
+        "logo": "/logos/DK/uniqlo.webp"
       },
       {
         "id": "urvaerket",
