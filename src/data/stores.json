@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-10",
+  "hentet": "2026-12-11",
   "land": {
     "NO": [
       {
@@ -5631,22 +5631,15 @@
       {
         "id": "safira",
         "navn": "Safira",
-        "kategorier": [
-          "mote"
-        ],
+        "kategorier": [],
         "satser": {
-          "trumf": {
-            "verdi": 6.2,
-            "opptil": false,
-            "kilde": "https://trumfnetthandel.no/cashback/safira-trumf"
-          },
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/safira/0192958a-3d0c-73f6-8808-283b59ffe62b"
           }
         },
-        "logo": "/logos/NO/safira.webp"
+        "logo": "/logos/SE/safira.webp"
       },
       {
         "id": "samsung",
@@ -10918,6 +10911,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-18"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/hugo-boss/01896310-13a3-7209-99fa-b9b39702de45"
           },
           "klarna-se": {
@@ -18412,6 +18409,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-18"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/hugo-boss/01896310-13a3-7209-99fa-b9b39702de45"
           },
           "klarna-dk": {
