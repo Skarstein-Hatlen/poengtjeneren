@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-11",
+  "hentet": "2026-12-12",
   "land": {
     "NO": [
       {
@@ -5375,21 +5375,6 @@
         "logo": "/logos/NO/puma.webp"
       },
       {
-        "id": "pyretogsnackan",
-        "navn": "Pyret og Snäckan",
-        "kategorier": [
-          "barn"
-        ],
-        "satser": {
-          "trumf": {
-            "verdi": 3.1,
-            "opptil": false,
-            "kilde": "https://trumfnetthandel.no/cashback/pyret-and-snackan-trumf"
-          }
-        },
-        "logo": "/logos/NO/pyretogsnackan.webp"
-      },
-      {
         "id": "qatarairways",
         "navn": "Qatar Airways",
         "kategorier": [
@@ -5631,15 +5616,22 @@
       {
         "id": "safira",
         "navn": "Safira",
-        "kategorier": [],
+        "kategorier": [
+          "mote"
+        ],
         "satser": {
+          "trumf": {
+            "verdi": 6.2,
+            "opptil": false,
+            "kilde": "https://trumfnetthandel.no/cashback/safira-trumf"
+          },
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/safira/0192958a-3d0c-73f6-8808-283b59ffe62b"
           }
         },
-        "logo": "/logos/SE/safira.webp"
+        "logo": "/logos/NO/safira.webp"
       },
       {
         "id": "samsung",
@@ -7358,7 +7350,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 9.9,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/youwish"
           },
@@ -7752,6 +7744,10 @@
           "sas-online-shopping-se": {
             "verdi": 50,
             "opptil": false,
+            "kampanje": {
+              "verdi": 100,
+              "slutt": "2026-12-13"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/amazon/018ead91-a62a-71c0-b877-9faf0d120af4"
           }
         },
