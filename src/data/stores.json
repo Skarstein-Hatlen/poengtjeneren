@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-12",
+  "hentet": "2026-12-13",
   "land": {
     "NO": [
       {
@@ -5373,6 +5373,21 @@
         },
         "domene": "puma.com",
         "logo": "/logos/NO/puma.webp"
+      },
+      {
+        "id": "pyretogsnackan",
+        "navn": "Pyret og Snäckan",
+        "kategorier": [
+          "barn"
+        ],
+        "satser": {
+          "trumf": {
+            "verdi": 3.1,
+            "opptil": false,
+            "kilde": "https://trumfnetthandel.no/cashback/pyret-and-snackan-trumf"
+          }
+        },
+        "logo": "/logos/NO/pyretogsnackan.webp"
       },
       {
         "id": "qatarairways",
