@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-13",
+  "hentet": "2026-12-14",
   "land": {
     "NO": [
       {
@@ -57,13 +57,17 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 3.9,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/acer-trumf"
           },
           "sas-online-shopping": {
             "verdi": 10,
             "opptil": false,
+            "kampanje": {
+              "verdi": 30,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/acer/01896310-f77f-72c9-9b07-830ad79ad27f"
           },
           "klarna": {
@@ -83,13 +87,17 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 4.6,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/adidas-trumfs"
           },
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/adidas/0189630e-5d7e-709b-a148-a7237fda75ee"
           },
           "klarna": {
@@ -803,6 +811,10 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/bjorn-borg/01896308-503c-73a5-9ec8-382fd13dc580"
           }
         },
@@ -1034,7 +1046,7 @@
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/by-malene-birger/0198add9-2376-7149-8893-70d89ef702a6"
           },
           "klarna": {
-            "verdi": 3.5,
+            "verdi": 5.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/no/store/df38da69-2cec-4225-add3-a9dac059a7f0/by-malene-birger/pay-with-klarna/"
           }
@@ -1152,7 +1164,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 5.4,
+            "verdi": 3.9,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/christiania-glasmagasintrumf"
           }
@@ -1320,7 +1332,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 4.6,
+            "verdi": 7.8,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/db-trumf1"
           },
@@ -1343,10 +1355,6 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/db-journey/01896310-78d4-7290-bebb-ae80a7cd6ef1"
           }
         },
@@ -1570,10 +1578,6 @@
           "sas-online-shopping": {
             "verdi": 10,
             "opptil": false,
-            "kampanje": {
-              "verdi": 20,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/dustin-1/0189630b-a1fd-7133-b07a-084f91874cd8"
           }
         },
@@ -1615,6 +1619,10 @@
           "sas-online-shopping": {
             "verdi": 15,
             "opptil": false,
+            "kampanje": {
+              "verdi": 30,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/dyson/01896310-bb05-734c-87c7-a0d8eadfe399"
           },
           "klarna": {
@@ -2227,7 +2235,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.2,
+            "verdi": 4.6,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/floyd-trumf"
           },
@@ -2355,7 +2363,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.2,
+            "verdi": 4.6,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/framsport-trumf"
           },
@@ -2475,7 +2483,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 7.8,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/getyourguide-trumf"
           },
@@ -2608,7 +2616,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 7.8,
+            "verdi": 5.4,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/gullfunn-trumf"
           },
@@ -2678,10 +2686,6 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/haglofs/018f1a0b-1749-708d-bbec-9aa03594b3b0"
           }
         },
@@ -2852,6 +2856,10 @@
           "sas-online-shopping": {
             "verdi": 15,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/homeroom/0189630c-993e-7061-bb1a-d41d2272a9bf"
           }
         },
@@ -3024,7 +3032,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.2,
+            "verdi": 9.3,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/ideal-of-sweden-trumf"
           },
@@ -3076,6 +3084,10 @@
           "sas-online-shopping": {
             "verdi": 50,
             "opptil": false,
+            "kampanje": {
+              "verdi": 100,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/inkclub/01896308-9acc-7096-9b2a-e74389673a4b"
           },
           "klarna": {
@@ -3316,7 +3328,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 5.4,
+            "verdi": 4.6,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/junkyard-trumf"
           }
@@ -3389,10 +3401,6 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/kicks/01932f75-1211-7244-b60c-0fe79fd03b46"
           },
           "klarna": {
@@ -3428,13 +3436,17 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.2,
+            "verdi": 8.5,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/kinogavekort-trumf"
           },
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 75,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/kinogavekort/0189630f-e2f4-70f8-9e96-f69763665520"
           }
         },
@@ -3507,7 +3519,7 @@
             "opptil": false,
             "kampanje": {
               "verdi": 30,
-              "slutt": "2026-12-13"
+              "slutt": "2026-12-20"
             },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/kjell-co-no/0189630d-b8f2-71cc-9d1f-3070ccc4c33a"
           },
@@ -3636,17 +3648,13 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 11.7,
+            "verdi": 5.4,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/loccitane-trumf"
           },
           "sas-online-shopping": {
             "verdi": 50,
             "opptil": false,
-            "kampanje": {
-              "verdi": 75,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/loccitane/019600e6-28a1-717b-aa0b-efdf752d8702"
           }
         },
@@ -3660,7 +3668,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 9.3,
+            "verdi": 7.8,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/trumflampegiganten"
           },
@@ -3693,10 +3701,6 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/lampemesteren/01896308-b758-703a-8f2a-7d8ab49b690e"
           },
           "klarna": {
@@ -3769,10 +3773,6 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/lego/01896310-5de4-71af-9cfa-190c9eebec97"
           }
         },
@@ -3852,7 +3852,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 8.5,
+            "verdi": 10.1,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/lensway-trumf"
           },
@@ -4047,7 +4047,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.2,
+            "verdi": 3.9,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/lyko-trumf"
           },
@@ -4442,10 +4442,6 @@
           "sas-online-shopping": {
             "verdi": 15,
             "opptil": false,
-            "kampanje": {
-              "verdi": 30,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/mytheresa/019edad6-5e38-7178-ae89-d222ff519417"
           },
           "klarna": {
@@ -4594,6 +4590,10 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/newport/0189630d-4e7a-7014-9943-41d6625a52b9"
           }
         },
@@ -5009,21 +5009,17 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 4.6,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/trumfoutnorth"
           },
           "sas-online-shopping": {
             "verdi": 15,
             "opptil": false,
-            "kampanje": {
-              "verdi": 30,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/outnorth/01896307-cb70-7078-96e6-9379b454803c"
           },
           "klarna": {
-            "verdi": 3.5,
+            "verdi": 4,
             "opptil": false,
             "kilde": "https://www.klarna.com/no/store/1f312e87-b927-4a0a-82ab-383d5d7aa939/outnorth/pay-with-klarna/"
           }
@@ -5171,17 +5167,13 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 2.3,
+            "verdi": 5.4,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/philips-home-applicances-trumf"
           },
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/philips/01896307-ce95-73ec-b705-8d5a7c4410b2"
           }
         },
@@ -5196,7 +5188,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 7.8,
+            "verdi": 5.4,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/philips-hue-trumf"
           },
@@ -5281,10 +5273,6 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/polarnopyret/0189630a-4f00-71b4-b13a-6a93082439a9"
           },
           "klarna": {
@@ -5442,7 +5430,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 7.8,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/trumfradissonhotels"
           }
@@ -5520,10 +5508,6 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/revolution-race/019a5e2b-866b-702d-b295-e28101b5ba41"
           },
           "klarna": {
@@ -5658,6 +5642,10 @@
           "sas-online-shopping": {
             "verdi": 15,
             "opptil": false,
+            "kampanje": {
+              "verdi": 30,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/samsung/018f3367-2401-704c-900c-526d7eecfc51"
           },
           "klarna": {
@@ -5829,13 +5817,17 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 3.9,
+            "verdi": 5.4,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/sharkninja-trumf"
           },
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/sharkninja/019e4465-abe2-7069-a495-477ebb1168ba"
           }
         },
@@ -5915,7 +5907,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 3.1,
+            "verdi": 3.9,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/skeidar-trumf"
           },
@@ -5964,7 +5956,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 7.8,
+            "verdi": 5.4,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/skogstad-sport-trumf"
           },
@@ -6107,10 +6099,6 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/sofas-more/019acabe-1ceb-72e7-88b5-ef434d15ce09"
           }
         },
@@ -6124,7 +6112,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 10.9,
+            "verdi": 7.8,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/sofas-and-more-trumf"
           }
@@ -6352,6 +6340,10 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/stiga-games/0189630d-131c-72d8-a05d-bc63e8a266dd"
           }
         },
@@ -6408,6 +6400,10 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/stormberg/01896308-9574-7200-98c1-2eb995cc8de0"
           }
         },
@@ -7214,10 +7210,6 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/watery/0189630e-696e-72ee-9f35-c16d8e6c5924"
           }
         },
@@ -7365,7 +7357,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.2,
+            "verdi": 9.9,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/youwish"
           },
@@ -7523,6 +7515,10 @@
           "sas-online-shopping-se": {
             "verdi": 10,
             "opptil": false,
+            "kampanje": {
+              "verdi": 30,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/acer/01896310-f77f-72c9-9b07-830ad79ad27f"
           }
         },
@@ -7554,6 +7550,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/adidas/0189630e-5d7e-709b-a148-a7237fda75ee"
           },
           "klarna-se": {
@@ -7759,10 +7759,6 @@
           "sas-online-shopping-se": {
             "verdi": 50,
             "opptil": false,
-            "kampanje": {
-              "verdi": 100,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/amazon/018ead91-a62a-71c0-b877-9faf0d120af4"
           }
         },
@@ -7887,7 +7883,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/astrosweden/018abc11-c737-72a5-9183-f13cd99b8a8f"
           },
           "klarna-se": {
-            "verdi": 3.5,
+            "verdi": 2.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/a0ef8a01-e3b9-441c-a707-f5fc56b5c18a/astro-sweden/pay-with-klarna/"
           }
@@ -7918,7 +7914,7 @@
         ],
         "satser": {
           "klarna-se": {
-            "verdi": 1.5,
+            "verdi": 2,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/4074d12f-4fcf-452f-a253-1add0f8b16d7/asus-store/pay-with-klarna/"
           }
@@ -8187,10 +8183,6 @@
           "sas-online-shopping-se": {
             "verdi": 50,
             "opptil": false,
-            "kampanje": {
-              "verdi": 75,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/batteriexperten/01896308-01a2-7058-a537-bb687b41c4b4"
           },
           "klarna-se": {
@@ -8441,6 +8433,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/bjorn-borg/01896308-503c-73a5-9ec8-382fd13dc580"
           },
           "klarna-se": {
@@ -9109,10 +9105,6 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/db-journey/01896310-78d4-7290-bebb-ae80a7cd6ef1"
           }
         },
@@ -9131,7 +9123,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/delitea/01a0b389-9931-709b-bf7b-7f7e6fb6e4e2"
           },
           "klarna-se": {
-            "verdi": 3,
+            "verdi": 2,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/b6107acb-0466-4620-95ce-a9d7a68718b1/delitea/pay-with-klarna/"
           }
@@ -9357,10 +9349,6 @@
           "sas-online-shopping-se": {
             "verdi": 10,
             "opptil": false,
-            "kampanje": {
-              "verdi": 20,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/dustin-1/0189630b-a1fd-7133-b07a-084f91874cd8"
           }
         },
@@ -9376,6 +9364,10 @@
           "sas-online-shopping-se": {
             "verdi": 15,
             "opptil": false,
+            "kampanje": {
+              "verdi": 30,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/dyson/01896310-bb05-734c-87c7-a0d8eadfe399"
           },
           "klarna-se": {
@@ -9574,7 +9566,7 @@
       },
       {
         "id": "elon",
-        "navn": "Elon",
+        "navn": "ELON",
         "kategorier": [
           "hjem"
         ],
@@ -9584,18 +9576,12 @@
             "opptil": false,
             "kampanje": {
               "verdi": 30,
-              "slutt": "2026-12-13"
+              "slutt": "2026-12-20"
             },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/elon-/0189630d-2d48-7330-b48c-4658f8ebb237"
-          },
-          "klarna-se": {
-            "verdi": 2,
-            "opptil": true,
-            "kilde": "https://www.klarna.com/se/store/f9bfdc1b-50e4-4d4a-8a44-cd89d5d0518c/elon.se/pay-with-klarna/"
           }
         },
-        "domene": "elon.se",
-        "logo": "/logos/SE/elon.webp"
+        "logo": "/logos/NO/elon.webp"
       },
       {
         "id": "emiratesairlines",
@@ -10092,21 +10078,6 @@
         "logo": "/logos/SE/folkhemmet.webp"
       },
       {
-        "id": "foreo",
-        "navn": "Foreo",
-        "kategorier": [
-          "skjonnhet"
-        ],
-        "satser": {
-          "sas-online-shopping-se": {
-            "verdi": 50,
-            "opptil": false,
-            "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/foreo/0189630c-482a-7039-a729-c07250f5c828"
-          }
-        },
-        "logo": "/logos/SE/foreo.webp"
-      },
-      {
         "id": "fotbutiken",
         "navn": "Fotbutiken",
         "kategorier": [
@@ -10214,10 +10185,6 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/gant-3/01896312-beb2-7051-a0a1-ff2121e0dee9"
           }
         },
@@ -10358,10 +10325,6 @@
           "sas-online-shopping-se": {
             "verdi": 50,
             "opptil": false,
-            "kampanje": {
-              "verdi": 100,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/glowid/019fcd29-9ce6-7071-9fba-2e9c939d55fb"
           },
           "klarna-se": {
@@ -10559,10 +10522,6 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/haglofs/018f1a0b-1749-708d-bbec-9aa03594b3b0"
           }
         },
@@ -10820,6 +10779,10 @@
           "sas-online-shopping-se": {
             "verdi": 15,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/homeroom/0189630c-993e-7061-bb1a-d41d2272a9bf"
           }
         },
@@ -10899,12 +10862,12 @@
             "opptil": false,
             "kampanje": {
               "verdi": 50,
-              "slutt": "2026-12-13"
+              "slutt": "2026-12-20"
             },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/hudoteket/01896309-aa2d-71e5-9c48-248f03c79b6f"
           },
           "klarna-se": {
-            "verdi": 3,
+            "verdi": 4,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/2ece0d78-1f48-4960-9030-f1b79e24f811/hudoteket/pay-with-klarna/"
           }
@@ -11063,6 +11026,10 @@
           "sas-online-shopping-se": {
             "verdi": 50,
             "opptil": false,
+            "kampanje": {
+              "verdi": 100,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/inkclub/01896308-9acc-7096-9b2a-e74389673a4b"
           },
           "klarna-se": {
@@ -11313,10 +11280,6 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/junkyard/019c7b2a-0892-7181-9c77-ba7dee8b3d9f"
           }
         },
@@ -11666,10 +11629,6 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/lampemesteren/01896308-b758-703a-8f2a-7d8ab49b690e"
           }
         },
@@ -11733,10 +11692,6 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/lego/01896310-5de4-71af-9cfa-190c9eebec97"
           },
           "klarna-se": {
@@ -12181,10 +12136,6 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/lanna-mobler/01896312-5ad6-728c-816e-b50fd3b1f767"
           }
         },
@@ -12515,7 +12466,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/mq/01896309-644a-73ec-898e-0b73ec63e4f9"
           },
           "klarna-se": {
-            "verdi": 3.5,
+            "verdi": 5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/b8495464-98e3-4dc0-9838-8e763250848a/mq-marqet/pay-with-klarna/"
           }
@@ -12615,10 +12566,6 @@
           "sas-online-shopping-se": {
             "verdi": 15,
             "opptil": false,
-            "kampanje": {
-              "verdi": 30,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/mytheresa/019edad6-5e38-7178-ae89-d222ff519417"
           },
           "klarna-se": {
@@ -12716,6 +12663,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/newport/0189630d-4e7a-7014-9943-41d6625a52b9"
           },
           "klarna-se": {
@@ -13147,7 +13098,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/outl1/019e9785-274b-7017-8bd8-61fb7372192e"
           },
           "klarna-se": {
-            "verdi": 3,
+            "verdi": 2.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/b44455f1-8bd8-472b-b147-97efd7a6269d/outl1.se/pay-with-klarna/"
           }
@@ -13165,14 +13116,10 @@
           "sas-online-shopping-se": {
             "verdi": 15,
             "opptil": false,
-            "kampanje": {
-              "verdi": 30,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/outnorth/01896307-cb70-7078-96e6-9379b454803c"
           },
           "klarna-se": {
-            "verdi": 3.5,
+            "verdi": 4,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/9f6268fb-4787-48de-9074-b2c15002767d/outnorth/pay-with-klarna/"
           }
@@ -13273,10 +13220,6 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/parfym/01896308-8756-70e3-b42a-66850f7b1673"
           }
         },
@@ -13387,10 +13330,6 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/philips/01896307-ce95-73ec-b705-8d5a7c4410b2"
           }
         },
@@ -13820,10 +13759,6 @@
           "sas-online-shopping-se": {
             "verdi": 50,
             "opptil": false,
-            "kampanje": {
-              "verdi": 75,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/repeats/01a0c33c-1dff-7304-9155-5b575df8fc46"
           }
         },
@@ -13854,10 +13789,6 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/revolutionrace/019a5e2b-866b-702d-b295-e28101b5ba41"
           },
           "klarna-se": {
@@ -14011,14 +13942,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 75,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/safira/0192958a-3d0c-73f6-8808-283b59ffe62b"
           },
           "klarna-se": {
-            "verdi": 7.5,
+            "verdi": 5.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/7bace9cb-3657-4e4f-beb5-f224a28c799e/safira/pay-with-klarna/"
           }
@@ -14051,6 +13978,10 @@
           "sas-online-shopping-se": {
             "verdi": 15,
             "opptil": false,
+            "kampanje": {
+              "verdi": 30,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/samsung/018f3367-2401-704c-900c-526d7eecfc51"
           },
           "klarna-se": {
@@ -14227,6 +14158,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/sharkninja/019e4465-abe2-7069-a495-477ebb1168ba"
           },
           "klarna-se": {
@@ -14606,7 +14541,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/sony/0199b943-21ab-70fd-9417-c4e79b1b4446"
           },
           "klarna-se": {
-            "verdi": 2.5,
+            "verdi": 3.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/0ae68868-0e5a-467b-b5b6-fd812f0746e6/sony/pay-with-klarna/"
           }
@@ -14853,6 +14788,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/stiga-games/0189630d-131c-72d8-a05d-bc63e8a266dd"
           }
         },
@@ -15118,7 +15057,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/synoptik/01896312-0e40-70d5-ac09-6efad095edc9"
           },
           "klarna-se": {
-            "verdi": 4.5,
+            "verdi": 3,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/b00352b6-21fc-4ab3-9f70-e2950980ed4d/synoptik/pay-with-klarna/"
           }
@@ -15151,10 +15090,14 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/tallink/01967ca4-5b1b-7224-9756-cc2cc540a852"
           },
           "klarna-se": {
-            "verdi": 2,
+            "verdi": 3,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/26b6cd52-d013-4536-9fc6-9335ea5fd937/tallink-silja-line/pay-with-klarna/"
           }
@@ -15172,14 +15115,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 75,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/teknikdelar/0199f128-133f-7374-94b1-8df80e9804b0"
           },
           "klarna-se": {
-            "verdi": 4,
+            "verdi": 2.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/a1d33313-2dbe-4a2e-a9bb-153f6d1ab857/teknikdelar/pay-with-klarna/"
           }
@@ -15309,7 +15248,7 @@
         ],
         "satser": {
           "klarna-se": {
-            "verdi": 2,
+            "verdi": 3.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/1780a49e-03d1-4eb4-8770-531586f46477/tommy-hilfiger/pay-with-klarna/"
           }
@@ -15342,10 +15281,6 @@
           "sas-online-shopping-se": {
             "verdi": 50,
             "opptil": false,
-            "kampanje": {
-              "verdi": 100,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/trend-carpet/0197c10c-695d-734a-80cb-afa6b257734f"
           },
           "klarna-se": {
@@ -15906,10 +15841,6 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/watery/0189630e-696e-72ee-9f35-c16d8e6c5924"
           }
         },
@@ -16394,6 +16325,10 @@
           "sas-online-shopping-dk": {
             "verdi": 15,
             "opptil": false,
+            "kampanje": {
+              "verdi": 30,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/acer/01896310-f77f-72c9-9b07-830ad79ad27f"
           },
           "klarna-dk": {
@@ -16415,6 +16350,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/adidas/0189630e-5d7e-709b-a148-a7237fda75ee"
           },
           "klarna-dk": {
@@ -16796,10 +16735,6 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/bilbuster/01a1e8d9-447c-782d-8f73-4348075947a5"
           }
         }
@@ -16829,6 +16764,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/bjorn-borg/01896308-503c-73a5-9ec8-382fd13dc580"
           }
         },
@@ -17472,10 +17411,6 @@
           "sas-online-shopping-dk": {
             "verdi": 10,
             "opptil": false,
-            "kampanje": {
-              "verdi": 20,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/dustin-1/0189630b-a1fd-7133-b07a-084f91874cd8"
           }
         },
@@ -17491,6 +17426,10 @@
           "sas-online-shopping-dk": {
             "verdi": 15,
             "opptil": false,
+            "kampanje": {
+              "verdi": 30,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/dyson/01896310-bb05-734c-87c7-a0d8eadfe399"
           },
           "klarna-dk": {
@@ -18000,10 +17939,6 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/gant-3/01896312-beb2-7051-a0a1-ff2121e0dee9"
           }
         },
@@ -18214,10 +18149,6 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/haglofs/018f1a0b-1749-708d-bbec-9aa03594b3b0"
           }
         },
@@ -18388,8 +18319,12 @@
         ],
         "satser": {
           "sas-online-shopping-dk": {
-            "verdi": 14,
+            "verdi": 15,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/homeroom/0189630c-993e-7061-bb1a-d41d2272a9bf"
           }
         },
@@ -18555,6 +18490,10 @@
           "sas-online-shopping-dk": {
             "verdi": 50,
             "opptil": false,
+            "kampanje": {
+              "verdi": 100,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/inkclub/01896308-9acc-7096-9b2a-e74389673a4b"
           }
         },
@@ -18924,10 +18863,6 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/lego/01896310-5de4-71af-9cfa-190c9eebec97"
           }
         },
@@ -19187,10 +19122,6 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/magasin-1/01896310-cff7-730e-a0e8-c319ca656c74"
           }
         },
@@ -19527,10 +19458,6 @@
           "sas-online-shopping-dk": {
             "verdi": 15,
             "opptil": false,
-            "kampanje": {
-              "verdi": 30,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/mytheresa/019edad6-5e38-7178-ae89-d222ff519417"
           },
           "klarna-dk": {
@@ -19672,6 +19599,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/newport/0189630d-4e7a-7014-9943-41d6625a52b9"
           }
         },
@@ -19996,14 +19927,10 @@
           "sas-online-shopping-dk": {
             "verdi": 15,
             "opptil": false,
-            "kampanje": {
-              "verdi": 30,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/outnorth/01896307-cb70-7078-96e6-9379b454803c"
           },
           "klarna-dk": {
-            "verdi": 3.5,
+            "verdi": 4,
             "opptil": false,
             "kilde": "https://www.klarna.com/dk/store/043f8d82-8c7f-462d-b335-80f25fbd30bb/outnorth/pay-with-klarna/"
           }
@@ -20133,10 +20060,6 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/philips/01896307-ce95-73ec-b705-8d5a7c4410b2"
           }
         },
@@ -20419,10 +20342,6 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/revolutionrace/019a5e2b-866b-702d-b295-e28101b5ba41"
           }
         },
@@ -20528,6 +20447,10 @@
           "sas-online-shopping-dk": {
             "verdi": 15,
             "opptil": false,
+            "kampanje": {
+              "verdi": 30,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/samsung/018f3367-2401-704c-900c-526d7eecfc51"
           },
           "klarna-dk": {
@@ -20703,6 +20626,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/sharkninja/019e4465-abe2-7069-a495-477ebb1168ba"
           }
         },
@@ -20931,7 +20858,7 @@
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/sony/0199b943-21ab-70fd-9417-c4e79b1b4446"
           },
           "klarna-dk": {
-            "verdi": 2.5,
+            "verdi": 3.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/dk/store/5078010a-955e-4e8d-b3bf-04c59e743331/sony/pay-with-klarna/"
           }
@@ -21095,6 +21022,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/stiga-sports/0189630d-131c-72d8-a05d-bc63e8a266dd"
           }
         },
@@ -21323,7 +21254,7 @@
         ],
         "satser": {
           "klarna-dk": {
-            "verdi": 2,
+            "verdi": 3.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/dk/store/b998dafb-c98e-497b-8a80-6d7838114fac/tommy-hilfiger/pay-with-klarna/"
           }
@@ -21616,10 +21547,6 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-13"
-            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/watery/0189630e-696e-72ee-9f35-c16d8e6c5924"
           }
         },
