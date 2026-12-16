@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-14",
+  "hentet": "2026-12-16",
   "land": {
     "NO": [
       {
@@ -1850,7 +1850,7 @@
             "opptil": false,
             "kampanje": {
               "verdi": 50,
-              "slutt": "2026-12-31"
+              "slutt": "2026-12-18"
             },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/ellos-3/0189630a-d108-712a-8856-644fdd60eedb"
           }
@@ -2482,11 +2482,6 @@
           "reise"
         ],
         "satser": {
-          "trumf": {
-            "verdi": 6.2,
-            "opptil": false,
-            "kilde": "https://trumfnetthandel.no/cashback/getyourguide-trumf"
-          },
           "klarna": {
             "verdi": 2.5,
             "opptil": false,
@@ -3859,6 +3854,10 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-21"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/lensway/01896307-db4b-7046-b660-cca58f3d53f2"
           },
           "klarna": {
@@ -4858,6 +4857,11 @@
           "mote"
         ],
         "satser": {
+          "sas-online-shopping": {
+            "verdi": 25,
+            "opptil": false,
+            "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/object/01a27947-a496-7c7e-8615-ed05f821c658"
+          },
           "klarna": {
             "verdi": 3,
             "opptil": false,
@@ -5351,6 +5355,10 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/puma/01896311-6dc5-71e3-913b-755e3e93a3f2"
           },
           "klarna": {
@@ -6718,21 +6726,6 @@
         "logo": "/logos/NO/tripx.webp"
       },
       {
-        "id": "truestory",
-        "navn": "Truestory",
-        "kategorier": [
-          "hjem"
-        ],
-        "satser": {
-          "sas-online-shopping": {
-            "verdi": 25,
-            "opptil": false,
-            "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/truestory/01896310-c5df-7232-a2dc-589b6cddbee7"
-          }
-        },
-        "logo": "/logos/NO/truestory.webp"
-      },
-      {
         "id": "ttline",
         "navn": "TT-line",
         "kategorier": [
@@ -6881,6 +6874,10 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/vakre-vene/019be5ba-a3a8-7123-9165-fc4aa24f2604"
           }
         },
@@ -7947,6 +7944,10 @@
           "sas-online-shopping-se": {
             "verdi": 50,
             "opptil": false,
+            "kampanje": {
+              "verdi": 100,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/australian-bodycare/0189630f-53a2-70ae-9335-2e13d199108f"
           }
         },
@@ -9557,7 +9558,7 @@
             "opptil": false,
             "kampanje": {
               "verdi": 50,
-              "slutt": "2026-12-31"
+              "slutt": "2026-12-18"
             },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/ellos-3/0189630a-d108-712a-8856-644fdd60eedb"
           }
@@ -9566,7 +9567,7 @@
       },
       {
         "id": "elon",
-        "navn": "ELON",
+        "navn": "Elon",
         "kategorier": [
           "hjem"
         ],
@@ -9579,9 +9580,15 @@
               "slutt": "2026-12-20"
             },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/elon-/0189630d-2d48-7330-b48c-4658f8ebb237"
+          },
+          "klarna-se": {
+            "verdi": 2,
+            "opptil": true,
+            "kilde": "https://www.klarna.com/se/store/f9bfdc1b-50e4-4d4a-8a44-cd89d5d0518c/elon.se/pay-with-klarna/"
           }
         },
-        "logo": "/logos/NO/elon.webp"
+        "domene": "elon.se",
+        "logo": "/logos/SE/elon.webp"
       },
       {
         "id": "emiratesairlines",
@@ -11058,7 +11065,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/interflora/018abc10-e2a1-7029-a2d1-0df7f582fd1c"
           },
           "klarna-se": {
-            "verdi": 3,
+            "verdi": 4,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/b3b3f779-cc51-4fc0-934a-61d29344fa2b/interflora/pay-with-klarna/"
           }
@@ -11764,6 +11771,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-21"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/lensway/01896307-db4b-7046-b660-cca58f3d53f2"
           },
           "klarna-se": {
@@ -12950,6 +12961,21 @@
         "logo": "/logos/SE/oakley.webp"
       },
       {
+        "id": "object",
+        "navn": "OBJECT",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "sas-online-shopping-se": {
+            "verdi": 25,
+            "opptil": false,
+            "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/object/01a27947-a496-7c7e-8615-ed05f821c658"
+          }
+        },
+        "logo": "/logos/NO/object.webp"
+      },
+      {
         "id": "offwhite",
         "navn": "Off-White",
         "kategorier": [
@@ -13523,6 +13549,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/puma-1/01896311-6dc5-71e3-913b-755e3e93a3f2"
           },
           "klarna-se": {
@@ -17590,7 +17620,7 @@
             "opptil": false,
             "kampanje": {
               "verdi": 50,
-              "slutt": "2026-12-31"
+              "slutt": "2026-12-18"
             },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/ellos-3/0189630a-d108-712a-8856-644fdd60eedb"
           }
@@ -18138,6 +18168,24 @@
         },
         "domene": "hm.com",
         "logo": "/logos/DK/hm.webp"
+      },
+      {
+        "id": "hmhome",
+        "navn": "H&M Home",
+        "kategorier": [
+          "hjem"
+        ],
+        "satser": {
+          "sas-online-shopping-dk": {
+            "verdi": 25,
+            "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
+            "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/hm-home/01a27910-751d-7743-baca-a7f1791925bb"
+          }
+        }
       },
       {
         "id": "haglofs",
@@ -18908,6 +18956,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-21"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/lensway/01896307-db4b-7046-b660-cca58f3d53f2"
           },
           "klarna-dk": {
@@ -19230,6 +19282,10 @@
           "sas-online-shopping-dk": {
             "verdi": 15,
             "opptil": false,
+            "kampanje": {
+              "verdi": 30,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/matas/019c9982-a557-7050-963f-ed75c89bc565"
           },
           "klarna-dk": {
@@ -19773,8 +19829,19 @@
       {
         "id": "object",
         "navn": "Object",
-        "kategorier": [],
+        "kategorier": [
+          "mote"
+        ],
         "satser": {
+          "sas-online-shopping-dk": {
+            "verdi": 25,
+            "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
+            "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/object/01a27947-a496-7c7e-8615-ed05f821c658"
+          },
           "klarna-dk": {
             "verdi": 3,
             "opptil": false,
@@ -20202,6 +20269,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/puma-1/01896311-6dc5-71e3-913b-755e3e93a3f2"
           },
           "klarna-dk": {

@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-14",
+  "hentet": "2026-12-16",
   "kampanjer": [
     {
       "id": "dk-sas-mastercard-premium-velkomst",
@@ -761,10 +761,10 @@
       "program": "sas-online-shopping",
       "partner": "Ishavskraft strøm",
       "tittel": "Ishavskraft strøm",
-      "tekst": "Via SAS Shopping",
-      "verdi": 2000,
+      "tekst": "Via SAS Shopping · normalt 2 000",
+      "verdi": 4000,
       "enhet": "poeng",
-      "slutt": null,
+      "slutt": "2026-12-20",
       "url": "https://onlineshopping.flysas.com/nb-NO/butikker/ishavskraft-strøm/01896311-52f1-73e7-808c-3b4e7aea9371",
       "logo": "/logos/partnere/ishavskraft.webp"
     },
@@ -943,10 +943,10 @@
       "program": "sas-online-shopping",
       "partner": "Trøndermobil",
       "tittel": "Trøndermobil",
-      "tekst": "Via SAS Shopping · nye kunder · normalt 2 000",
-      "verdi": 3000,
+      "tekst": "Via SAS Shopping · nye kunder",
+      "verdi": 2000,
       "enhet": "poeng",
-      "slutt": "2026-12-20",
+      "slutt": null,
       "url": "https://onlineshopping.flysas.com/nb-NO/butikker/trondermobil/019fdc53-27e8-718c-96ec-7a21ea0cc9f2",
       "logo": "/logos/partnere/trondermobil.webp"
     },
