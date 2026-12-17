@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-16",
+  "hentet": "2026-12-17",
   "kampanjer": [
     {
       "id": "dk-sas-mastercard-premium-velkomst",
@@ -176,10 +176,10 @@
       "program": "sas-online-shopping-dk",
       "partner": "Disney+",
       "tittel": "Disney+",
-      "tekst": "Via SAS Shopping",
-      "verdi": 300,
+      "tekst": "Via SAS Shopping · normalt 500",
+      "verdi": 2000,
       "enhet": "poeng",
-      "slutt": null,
+      "slutt": "2026-12-31",
       "url": "https://onlineshopping.flysas.com/da-DK/butikker/disney+-1/0189630f-3511-7083-a0a4-a815ddbbba38",
       "logo": "/logos/DK/disney.webp"
     },
@@ -293,10 +293,10 @@
       "program": "sas-online-shopping-dk",
       "partner": "Mofibo",
       "tittel": "Mofibo",
-      "tekst": "Via SAS Shopping",
-      "verdi": 500,
+      "tekst": "Via SAS Shopping · normalt 500",
+      "verdi": 1000,
       "enhet": "poeng",
-      "slutt": null,
+      "slutt": "2026-12-31",
       "url": "https://onlineshopping.flysas.com/da-DK/butikker/mofibo/01896309-3382-7064-8492-7a9697ea0367",
       "logo": "/logos/kampanjer/sas-dk-mofibo.webp"
     },
@@ -389,7 +389,7 @@
       "enhet": "poeng",
       "slutt": null,
       "url": "https://onlineshopping.flysas.com/da-DK/butikker/sky-showtime/01918df2-dab9-710b-8016-dbfec600d48f",
-      "logo": "/logos/DK/skyshowtime.webp"
+      "logo": "/logos/NO/skyshowtime.webp"
     },
     {
       "id": "sas-dk-viaplay",
@@ -670,10 +670,10 @@
       "program": "sas-online-shopping",
       "partner": "Disney+",
       "tittel": "Disney+",
-      "tekst": "Via SAS Shopping",
-      "verdi": 300,
+      "tekst": "Via SAS Shopping · normalt 500",
+      "verdi": 2000,
       "enhet": "poeng",
-      "slutt": null,
+      "slutt": "2026-12-31",
       "url": "https://onlineshopping.flysas.com/nb-NO/butikker/disney+-1/0189630f-3511-7083-a0a4-a815ddbbba38",
       "logo": "/logos/NO/disney.webp"
     },
@@ -1228,10 +1228,10 @@
       "program": "sas-online-shopping-se",
       "partner": "Disney+",
       "tittel": "Disney+",
-      "tekst": "Via SAS Shopping",
-      "verdi": 300,
+      "tekst": "Via SAS Shopping · normalt 500",
+      "verdi": 2000,
       "enhet": "poeng",
-      "slutt": null,
+      "slutt": "2026-12-31",
       "url": "https://onlineshopping.flysas.com/sv-SE/butiker/disney+-1/0189630f-3511-7083-a0a4-a815ddbbba38",
       "logo": "/logos/SE/disney.webp"
     },

@@ -143,7 +143,7 @@
   "NO/ginatricot": "https://wlp.tcb-cdn.com/images/suppliers/large-logos/ginatricot_large_17102017.png",
   "NO/gonordiccruiseline": "https://wlp.tcb-cdn.com/images/suppliers/large-logos/gonordiccruiseline_198x75_white_202609080552.png",
   "NO/gr248ntfokus": "https://wlp.tcb-cdn.com/images/suppliers/large-logos/grontfokus_logo_large_05072024.png",
-  "NO/getyourguide": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/40c583a6-c8b1-49ba-8e77-7137e229884c/a58b62787fb3356c75e9b3578b85099c",
+  "NO/getyourguide": "https://wlp.tcb-cdn.com/images/suppliers/large-logos/getyourguide_large_16042024.png",
   "NO/gullfunn": "https://wlp.tcb-cdn.com/images/suppliers/large-logos/gullfunn_logo_large_24042023.png",
   "NO/guttelus": "https://wlp.tcb-cdn.com/images/suppliers/large-logos/guttelus_logo_large_27042026.png",
   "NO/h248ie": "https://wlp.tcb-cdn.com/images/suppliers/large-logos/hoie_large_11052023.png",
@@ -2195,8 +2195,8 @@
   "sjekk:https://storage.onlineshopping.loyaltykey.com/storage/app/public/shops/images/Kx6l14cDjuph3QgyPLshxdHcW7kiz72czrcRA7oj.png": "nei",
   "sjekk:https://storage.onlineshopping.loyaltykey.com/storage/app/public/shops/images/Ttwz1Al1zvPCvaCU53ZksWBxmSzCxfdYIgkP8Zqt.png": "ja",
   "sjekk:https://storage.onlineshopping.loyaltykey.com/storage/app/public/shops/images/Y8p2GNZXOIZyMnV2WSe7SQdR6NGIRUmk597uKUgF.png": "nei",
-  "sok:SE/vyflygbussarna": "ingen:2026-11-17",
-  "sok:DK/bilbuster": "ingen:2026-11-17",
+  "sok:SE/vyflygbussarna": "ingen:2026-12-17",
+  "sok:DK/bilbuster": "ingen:2026-12-17",
   "sjekk:https://storage.onlineshopping.loyaltykey.com/storage/app/public/shops/images/JNJOIojbqRBGaqfHNr7kDrUmzyIGsKQq7QJkRZRg.png": "nei",
   "sjekk:https://storage.onlineshopping.loyaltykey.com/storage/app/public/shops/images/akkFUYGtTH2UFhRDdmSeRy3s6ZM1Q3KXFQlcoPKZ.png": "nei",
   "sok:SE/sologstrand": "ingen:2026-11-18",
@@ -2500,5 +2500,8 @@
   "sjekk:https://images.loyaltykey.com/onlineshopping/shops/images/3TEAEzT2TY9m9Y0RF18KskcchmdXpBsTTkXixXID.png": "nei",
   "sjekk:https://images.loyaltykey.com/onlineshopping/shops/images/wokppYL8zjsatZRhbQQ79GHVempFYGKyqKZhyjBS.png": "nei",
   "sjekk:https://images.loyaltykey.com/onlineshopping/shops/images/F4rlV8DfCKIOTaO62TYVQf2Ygsur9nVHBIZurstE.png": "nei",
-  "sok:DK/hmhome": "ingen:2026-12-16"
+  "sok:DK/hmhome": "ingen:2026-12-16",
+  "SE/wild": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/50b797d8-b12a-4dbd-a2f8-89973c6b5f0b/0195e52e8943a8b508230d1cfc14dad2",
+  "NO/wild": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/50b797d8-b12a-4dbd-a2f8-89973c6b5f0b/0195e52e8943a8b508230d1cfc14dad2",
+  "sjekk:https://images.loyaltykey.com/onlineshopping/shops/images/DXa2gqELItqkcisywJGVK59V1mNU14P9jcmsg1mB.png": "nei"
 }
