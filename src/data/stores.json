@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-17",
+  "hentet": "2026-12-18",
   "land": {
     "NO": [
       {
@@ -2089,7 +2089,7 @@
             "opptil": false,
             "kampanje": {
               "verdi": 50,
-              "slutt": "2026-12-31"
+              "slutt": "2026-12-20"
             },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/farmasiet/0189630e-f90a-731d-84b2-1094d26349be"
           },
@@ -2512,14 +2512,8 @@
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/gina-tricot-ab/0189630a-28d0-70b3-bbe0-1867fcea0f9d"
-          },
-          "klarna": {
-            "verdi": 3,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/no/store/42e1e7c3-4653-4a35-87b5-9c1a6b402527/gina-tricot/pay-with-klarna/"
           }
         },
-        "domene": "ginatricot.com",
         "logo": "/logos/NO/ginatricot.webp"
       },
       {
@@ -10290,14 +10284,8 @@
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/gina-tricot-ab/0189630a-28d0-70b3-bbe0-1867fcea0f9d"
-          },
-          "klarna-se": {
-            "verdi": 3,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/se/store/a254a369-dc78-4c77-b894-45f109fdaf45/gina-tricot/pay-with-klarna/"
           }
         },
-        "domene": "ginatricot.com",
         "logo": "/logos/SE/ginatricot.webp"
       },
       {
@@ -13112,6 +13100,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/otto-suenson/01a061f3-cf1c-72ff-b6a6-d838f5ed65ed"
           }
         }
@@ -18061,14 +18053,8 @@
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/gina-tricot-ab/0189630a-28d0-70b3-bbe0-1867fcea0f9d"
-          },
-          "klarna-dk": {
-            "verdi": 3,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/dk/store/63882e46-70e9-4a7c-8c94-a0e735935e0b/gina-tricot/pay-with-klarna/"
           }
         },
-        "domene": "ginatricot.com",
         "logo": "/logos/DK/ginatricot.webp"
       },
       {
@@ -20747,6 +20733,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 100,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/sif-jakobs/01896311-0958-725c-b6df-4d2efeaf54c9"
           }
         },

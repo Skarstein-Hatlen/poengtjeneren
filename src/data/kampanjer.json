@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-17",
+  "hentet": "2026-12-18",
   "kampanjer": [
     {
       "id": "dk-sas-mastercard-premium-velkomst",
@@ -52,19 +52,6 @@
       "slutt": "2027-05-30",
       "url": "https://www.retnemt.dk/kampagne/sas-eurobonus",
       "logo": "/logos/partnere/retnemt.webp"
-    },
-    {
-      "id": "sas-business-dk-velkomst",
-      "land": "DK",
-      "program": "eurobonus",
-      "partner": "SAS EuroBonus Business",
-      "tittel": "SAS EuroBonus Business",
-      "tekst": "Firmakort til virksomheder.",
-      "verdi": 20000,
-      "enhet": "poeng",
-      "slutt": null,
-      "url": "https://eurobonusbusiness.flysas.com/da",
-      "logo": "/logos/partnere/sas.webp"
     },
     {
       "id": "sas-dk-3-internet",
@@ -587,19 +574,6 @@
       "logo": "/logos/partnere/amex.webp"
     },
     {
-      "id": "sas-business-no-velkomst",
-      "land": "NO",
-      "program": "eurobonus",
-      "partner": "SAS EuroBonus Business",
-      "tittel": "SAS EuroBonus Business",
-      "tekst": "Bedriftskort for firmaer.",
-      "verdi": 20000,
-      "enhet": "poeng",
-      "slutt": null,
-      "url": "https://eurobonusbusiness.flysas.com/no",
-      "logo": "/logos/partnere/sas.webp"
-    },
-    {
       "id": "sas-no-albert",
       "land": "NO",
       "program": "sas-online-shopping",
@@ -1027,19 +1001,6 @@
       "slutt": null,
       "url": "https://www.lunar.se/privat/sas-eurobonus",
       "logo": "/logos/partnere/lunar.webp"
-    },
-    {
-      "id": "sas-business-se-velkomst",
-      "land": "SE",
-      "program": "eurobonus",
-      "partner": "SAS EuroBonus Business",
-      "tittel": "SAS EuroBonus Business",
-      "tekst": "Företagskort för företag.",
-      "verdi": 20000,
-      "enhet": "poeng",
-      "slutt": null,
-      "url": "https://eurobonusbusiness.flysas.com/sv",
-      "logo": "/logos/partnere/sas.webp"
     },
     {
       "id": "sas-se-albert",
