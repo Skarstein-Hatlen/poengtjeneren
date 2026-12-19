@@ -404,7 +404,7 @@
   "NO/vinlagringskompaniet": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/5c355410-65b1-4673-8903-2d03401e0549/e4facf666a9384b8bb53a1ec1b4b92e6",
   "NO/volt": "https://storage.onlineshopping.loyaltykey.com/storage/app/public/shops/images/pi5JvawMR6n8sVBgL2Os0DujlCnzlxRrsLn7QPuQ.png",
   "NO/vybuss": "https://storage.onlineshopping.loyaltykey.com/storage/app/public/shops/images/doUvrIhUhPm8YoCDIR8GLdwnoRhOptG3Zynd5XRC.png",
-  "NO/wakakuu": "https://wlp.tcb-cdn.com/images/suppliers/large-logos/wakakuu_logo_large_15042026.png",
+  "NO/wakakuu": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/143fd8bd-1276-45ec-bf51-e35ef1ff82b7/fcc4db14c739f6bd836eecb9c9f4c603",
   "NO/watery": "https://wlp.tcb-cdn.com/images/suppliers/large-logos/watery_large_logo_02092025.png",
   "NO/vyexpress": "https://wlp.tcb-cdn.com/images/suppliers/large-logos/vybuss_logo_large_24012025.png",
   "NO/weloveholidays": "https://wlp.tcb-cdn.com/images/suppliers/large-logos/weloveholidays_large_logo_07052026.png",
@@ -1075,7 +1075,7 @@
   "DK/hm": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/c009c249-1dd4-4098-9f3f-9ba558fe8fd1/63a3b86d63aefefb7999466e361a2d72",
   "DK/haveglad": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/19628829-999b-4828-97b7-be8bdc99f25d/33237116f0dc7e784c3bdc8b0634324f",
   "DK/healthwell": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/148526f4-bb20-4bec-b88e-8fc9d5c94283/63f7e66be313a2dac9a6b8a13737e963",
-  "DK/hometex": "https://storage.onlineshopping.loyaltykey.com/storage/app/public/shops/images/YWddBN792ioQeglnoSWrKwkNWelhqqbfjhABdEiz.png",
+  "DK/hometex": "https://images.loyaltykey.com/onlineshopping/shops/images/YWddBN792ioQeglnoSWrKwkNWelhqqbfjhABdEiz.png",
   "DK/holdit": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/81848447-b65d-4459-8ed4-7deef72a94c8/a910dce7b74d8fbf10e98ad774429915",
   "DK/helsegrossisten": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/dc459128-e8b5-4e0e-aca4-c84478fb514f/f2f14ccf8aa01f982ff926ffe84beb74",
   "DK/herschelsupplyco": "https://storage.onlineshopping.loyaltykey.com/storage/app/public/shops/images/Herschel_Supply_Company-1689584084.jpg",
@@ -2121,7 +2121,7 @@
   "NO/authenticscandinavia": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/8f1b6c63-a44f-4645-ac5b-86556a88cd0d/620269fe2f1e9deec1ced8022c230eeb",
   "sok:SE/authenticscandinavia": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/8f1b6c63-a44f-4645-ac5b-86556a88cd0d/620269fe2f1e9deec1ced8022c230eeb",
   "SE/authenticscandinavia": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/8f1b6c63-a44f-4645-ac5b-86556a88cd0d/620269fe2f1e9deec1ced8022c230eeb",
-  "sok:SE/ottosuenson": "ingen:2026-11-19",
+  "sok:SE/ottosuenson": "ingen:2026-12-19",
   "sok:DK/authenticscandinavia": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/8f1b6c63-a44f-4645-ac5b-86556a88cd0d/620269fe2f1e9deec1ced8022c230eeb",
   "DK/authenticscandinavia": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/8f1b6c63-a44f-4645-ac5b-86556a88cd0d/620269fe2f1e9deec1ced8022c230eeb",
   "SE/eneba": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/a2a83ea8-db31-4051-a18c-081aa28ecf47/3b0ec9ca00ee8b927aed4fb193d2720a",
@@ -2504,5 +2504,6 @@
   "SE/wild": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/50b797d8-b12a-4dbd-a2f8-89973c6b5f0b/0195e52e8943a8b508230d1cfc14dad2",
   "NO/wild": "https://assets.klarnacdn.net/rs:fit:200:200:1:1/bg:255:255:255/image/50b797d8-b12a-4dbd-a2f8-89973c6b5f0b/0195e52e8943a8b508230d1cfc14dad2",
   "sjekk:https://images.loyaltykey.com/onlineshopping/shops/images/DXa2gqELItqkcisywJGVK59V1mNU14P9jcmsg1mB.png": "nei",
-  "sjekk:https://images.loyaltykey.com/onlineshopping/shops/images/ttn7G3e5YhIEotx3thPOnUn69rnUb9sLop5hd1m5.png": "ja"
+  "sjekk:https://images.loyaltykey.com/onlineshopping/shops/images/ttn7G3e5YhIEotx3thPOnUn69rnUb9sLop5hd1m5.png": "ja",
+  "sjekk:https://images.loyaltykey.com/onlineshopping/shops/images/YWddBN792ioQeglnoSWrKwkNWelhqqbfjhABdEiz.png": "ja"
 }

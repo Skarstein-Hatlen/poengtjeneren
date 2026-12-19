@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-18",
+  "hentet": "2026-12-19",
   "land": {
     "NO": [
       {
@@ -7172,16 +7172,11 @@
       },
       {
         "id": "wakakuu",
-        "navn": "Wakakuu",
+        "navn": "WAKAKUU",
         "kategorier": [
           "mote"
         ],
         "satser": {
-          "trumf": {
-            "verdi": 7.8,
-            "opptil": false,
-            "kilde": "https://trumfnetthandel.no/cashback/wakakuu-trumf"
-          },
           "klarna": {
             "verdi": 4,
             "opptil": false,
@@ -7369,7 +7364,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 9.9,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/youwish"
           },
@@ -10901,10 +10896,6 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-18"
-            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/hugo-boss/01896310-13a3-7209-99fa-b9b39702de45"
           },
           "klarna-se": {
@@ -18377,6 +18368,25 @@
         "logo": "/logos/DK/holdit.webp"
       },
       {
+        "id": "hometex",
+        "navn": "Home-Tex",
+        "kategorier": [
+          "hjem"
+        ],
+        "satser": {
+          "sas-online-shopping-dk": {
+            "verdi": 25,
+            "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-20"
+            },
+            "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/home-tex-1/0189630f-3ad3-72cf-9292-513db790fab6"
+          }
+        },
+        "logo": "/logos/DK/hometex.webp"
+      },
+      {
         "id": "homeroom",
         "navn": "Homeroom",
         "kategorier": [
@@ -18420,10 +18430,6 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
-            "kampanje": {
-              "verdi": 50,
-              "slutt": "2026-12-18"
-            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/hugo-boss/01896310-13a3-7209-99fa-b9b39702de45"
           },
           "klarna-dk": {
