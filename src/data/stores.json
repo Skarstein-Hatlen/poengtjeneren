@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-19",
+  "hentet": "2026-12-20",
   "land": {
     "NO": [
       {
@@ -1293,10 +1293,6 @@
           "sas-online-shopping": {
             "verdi": 10,
             "opptil": false,
-            "kampanje": {
-              "verdi": 20,
-              "slutt": "2026-12-19"
-            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/computersalg/0189630e-21d9-70b4-9f7a-92a6704964ac"
           },
           "klarna": {
@@ -13880,22 +13876,6 @@
         "logo": "/logos/DK/rito.webp"
       },
       {
-        "id": "roahiking",
-        "navn": "Roa Hiking",
-        "kategorier": [
-          "mote"
-        ],
-        "satser": {
-          "klarna-se": {
-            "verdi": 3.5,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/se/store/72ecdb17-fda2-4e5d-bb57-3a81412f5ceb/roa-hiking/pay-with-klarna/"
-          }
-        },
-        "domene": "roa-hiking.com",
-        "logo": "/logos/SE/roahiking.webp"
-      },
-      {
         "id": "robertocavalli",
         "navn": "Roberto Cavalli",
         "kategorier": [
@@ -15430,7 +15410,7 @@
         ],
         "satser": {
           "klarna-se": {
-            "verdi": 3.5,
+            "verdi": 4.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/d84efa32-ed98-4732-90c9-2bc00a20969d/twinset/pay-with-klarna/"
           }
@@ -21321,7 +21301,7 @@
         ],
         "satser": {
           "klarna-dk": {
-            "verdi": 3.5,
+            "verdi": 2,
             "opptil": false,
             "kilde": "https://www.klarna.com/dk/store/b998dafb-c98e-497b-8a80-6d7838114fac/tommy-hilfiger/pay-with-klarna/"
           }
