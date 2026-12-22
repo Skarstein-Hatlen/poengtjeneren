@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-21",
+  "hentet": "2026-12-22",
   "land": {
     "NO": [
       {
@@ -752,6 +752,11 @@
             "verdi": 4.6,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/bik-bok-trumf"
+          },
+          "sas-online-shopping": {
+            "verdi": 25,
+            "opptil": false,
+            "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/bik-bok/01896309-6122-73a7-8776-d8d505e679d5"
           }
         },
         "logo": "/logos/NO/bikbok.webp"
@@ -2199,6 +2204,10 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2027-01-03"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/flowlife/019a1174-de0b-7066-a09b-15833c2450d4"
           }
         },
@@ -2653,15 +2662,9 @@
         "id": "haglofs",
         "navn": "Haglöfs",
         "kategorier": [
-          "mote",
-          "sport"
+          "mote"
         ],
         "satser": {
-          "trumf": {
-            "verdi": 6.2,
-            "opptil": false,
-            "kilde": "https://trumfnetthandel.no/cashback/haglofs-trumf"
-          },
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
@@ -3059,6 +3062,10 @@
           "sas-online-shopping": {
             "verdi": 50,
             "opptil": false,
+            "kampanje": {
+              "verdi": 100,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/inkclub/01896308-9acc-7096-9b2a-e74389673a4b"
           },
           "klarna": {
@@ -3838,6 +3845,21 @@
         "logo": "/logos/NO/lensway.webp"
       },
       {
+        "id": "leochevon",
+        "navn": "Leo Chevon",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "sas-online-shopping": {
+            "verdi": 25,
+            "opptil": false,
+            "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/leo-chevon/01a298d0-5591-7672-9112-a59dd2959dda"
+          }
+        },
+        "logo": "/logos/NO/leochevon.webp"
+      },
+      {
         "id": "lexington",
         "navn": "Lexington",
         "kategorier": [
@@ -3867,6 +3889,21 @@
           }
         },
         "logo": "/logos/NO/libresse.webp"
+      },
+      {
+        "id": "liestudio",
+        "navn": "Lié Studio",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "sas-online-shopping": {
+            "verdi": 25,
+            "opptil": false,
+            "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/lie-studio/01a1d035-3d43-700f-984b-7663abe1c67e"
+          }
+        },
+        "logo": "/logos/NO/liestudio.webp"
       },
       {
         "id": "liffner",
@@ -5488,6 +5525,10 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/revolution-race/019a5e2b-866b-702d-b295-e28101b5ba41"
           },
           "klarna": {
@@ -8250,22 +8291,6 @@
         "logo": "/logos/SE/beredd.webp"
       },
       {
-        "id": "bernadellistore",
-        "navn": "Bernadelli Store",
-        "kategorier": [
-          "mote"
-        ],
-        "satser": {
-          "klarna-se": {
-            "verdi": 3.5,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/se/store/6fd8aca6-e9d5-492e-8e7e-346f800c6c6d/bernadelli-store/pay-with-klarna/"
-          }
-        },
-        "domene": "bernardellistores.com",
-        "logo": "/logos/SE/bernadellistore.webp"
-      },
-      {
         "id": "bestcanvas",
         "navn": "Bestcanvas",
         "kategorier": [],
@@ -8397,6 +8422,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 75,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/bjorn-borg/01896308-503c-73a5-9ec8-382fd13dc580"
           },
           "klarna-se": {
@@ -10293,6 +10322,10 @@
           "sas-online-shopping-se": {
             "verdi": 15,
             "opptil": false,
+            "kampanje": {
+              "verdi": 30,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/golvpoolen/0189630a-eb8f-7075-b244-c68e0c6e1e8a"
           }
         },
@@ -10424,6 +10457,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/guldfynd/01896309-d275-7391-aeb2-fdf08b9140e4"
           }
         },
@@ -11001,7 +11038,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/interflora/018abc10-e2a1-7029-a2d1-0df7f582fd1c"
           },
           "klarna-se": {
-            "verdi": 4,
+            "verdi": 3,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/b3b3f779-cc51-4fc0-934a-61d29344fa2b/interflora/pay-with-klarna/"
           }
@@ -11283,6 +11320,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2027-01-03"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/kicks/01932f75-1211-7244-b60c-0fe79fd03b46"
           },
           "klarna-se": {
@@ -11395,6 +11436,10 @@
           "sas-online-shopping-se": {
             "verdi": 10,
             "opptil": false,
+            "kampanje": {
+              "verdi": 30,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/kjell-company/0189630d-b8f2-71cc-9d1f-3070ccc4c33a"
           },
           "klarna-se": {
@@ -11431,6 +11476,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 75,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/kockums-jernverk/01961ab7-0954-7171-851c-584c6c6052e7"
           }
         },
@@ -11802,6 +11851,21 @@
         "logo": "/logos/SE/libresse.webp"
       },
       {
+        "id": "liestudio",
+        "navn": "Lié Studio",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "sas-online-shopping-se": {
+            "verdi": 25,
+            "opptil": false,
+            "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/lie-studio/01a1d035-3d43-700f-984b-7663abe1c67e"
+          }
+        },
+        "logo": "/logos/SE/liestudio.webp"
+      },
+      {
         "id": "liffner",
         "navn": "Liffner",
         "kategorier": [
@@ -11889,6 +11953,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/lloyd-shoes/018abc11-bf2f-7341-a9fe-46704d307460"
           }
         },
@@ -12042,21 +12110,6 @@
         },
         "domene": "lyko.com",
         "logo": "/logos/SE/lyko.webp"
-      },
-      {
-        "id": "lyreco",
-        "navn": "Lyreco",
-        "kategorier": [
-          "mat"
-        ],
-        "satser": {
-          "sas-online-shopping-se": {
-            "verdi": 25,
-            "opptil": false,
-            "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/lyreco/01896311-eb4d-7140-ad2d-2580c49b2173"
-          }
-        },
-        "logo": "/logos/SE/lyreco.webp"
       },
       {
         "id": "lysman",
@@ -12880,6 +12933,24 @@
         "logo": "/logos/SE/nupo.webp"
       },
       {
+        "id": "narokollan",
+        "navn": "Närokollan",
+        "kategorier": [
+          "skjonnhet"
+        ],
+        "satser": {
+          "sas-online-shopping-se": {
+            "verdi": 25,
+            "opptil": false,
+            "kampanje": {
+              "verdi": 75,
+              "slutt": "2026-12-27"
+            },
+            "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/narokollan/01a298d5-a455-7da1-aec9-6f18708b2dec"
+          }
+        }
+      },
+      {
         "id": "oakley",
         "navn": "Oakley",
         "kategorier": [
@@ -13194,6 +13265,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/parfym/01896308-8756-70e3-b42a-66850f7b1673"
           }
         },
@@ -13374,7 +13449,7 @@
         ],
         "satser": {
           "klarna-se": {
-            "verdi": 3.5,
+            "verdi": 4.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/7df6f2a3-b28f-4288-8125-ec9f479b85ac/pinko/pay-with-klarna/"
           }
@@ -13687,6 +13762,22 @@
         "logo": "/logos/DK/reebok.webp"
       },
       {
+        "id": "refurbed",
+        "navn": "refurbed",
+        "kategorier": [
+          "elektronikk"
+        ],
+        "satser": {
+          "klarna-se": {
+            "verdi": 1,
+            "opptil": false,
+            "kilde": "https://www.klarna.com/se/store/12650e8f-299e-468c-a634-2598a88d99c3/refurbed/pay-with-klarna/"
+          }
+        },
+        "domene": "refurbed.se",
+        "logo": "/logos/SE/refurbed.webp"
+      },
+      {
         "id": "rehabgrossisten",
         "navn": "Rehabgrossisten",
         "kategorier": [
@@ -13779,6 +13870,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/revolutionrace/019a5e2b-866b-702d-b295-e28101b5ba41"
           },
           "klarna-se": {
@@ -14191,6 +14286,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/siemens/0199c3f9-87a4-73df-9412-b69270133dab"
           }
         },
@@ -15066,6 +15165,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/tallink/01967ca4-5b1b-7224-9756-cc2cc540a852"
           },
           "klarna-se": {
@@ -15481,6 +15584,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/urpenn/01909199-023e-72d1-9225-12612083a62e"
           }
         },
@@ -15672,6 +15779,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/vinkylen-1/018abc11-d276-70ea-b149-50ae4e0bd6bb"
           }
         },
@@ -16856,6 +16967,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/bosch-home/018e3827-6f29-71e6-beae-2be3af85c068"
           }
         },
@@ -18010,6 +18125,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2027-01-03"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/go-dream/0189630a-f625-7029-9a93-ed9bbdc2d5eb"
           }
         },
@@ -18228,6 +18347,10 @@
           "sas-online-shopping-dk": {
             "verdi": 50,
             "opptil": false,
+            "kampanje": {
+              "verdi": 75,
+              "slutt": "2027-01-03"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/healthwell/019f4b21-c095-7222-9b6a-634440c4b032"
           }
         },
@@ -18829,6 +18952,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2027-01-03"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/legeakademiet/01998033-1f30-73cc-b240-b265ed686494"
           }
         },
@@ -18939,6 +19066,21 @@
         },
         "domene": "levi.com",
         "logo": "/logos/DK/levis.webp"
+      },
+      {
+        "id": "liestudio",
+        "navn": "Lié Studio",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "sas-online-shopping-dk": {
+            "verdi": 25,
+            "opptil": false,
+            "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/lie-studio/01a1d035-3d43-700f-984b-7663abe1c67e"
+          }
+        },
+        "logo": "/logos/DK/liestudio.webp"
       },
       {
         "id": "liffner",
@@ -19625,6 +19767,21 @@
         "logo": "/logos/DK/nike.webp"
       },
       {
+        "id": "nordiccase",
+        "navn": "Nordic Case",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "sas-online-shopping-dk": {
+            "verdi": 25,
+            "opptil": false,
+            "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/nordic-case/019a0c1f-ab5f-721b-9c74-baba7bc8a2f6"
+          }
+        },
+        "logo": "/logos/DK/nordiccase.webp"
+      },
+      {
         "id": "nordicnest",
         "navn": "Nordic Nest",
         "kategorier": [
@@ -19864,6 +20021,10 @@
           "sas-online-shopping-dk": {
             "verdi": 50,
             "opptil": false,
+            "kampanje": {
+              "verdi": 75,
+              "slutt": "2027-01-03"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/onyx-cookware/01a04319-8c3e-70f1-80fb-7c2cdc036ea8"
           }
         },
@@ -20341,6 +20502,22 @@
         "logo": "/logos/DK/reebok.webp"
       },
       {
+        "id": "refurbed",
+        "navn": "refurbed",
+        "kategorier": [
+          "elektronikk"
+        ],
+        "satser": {
+          "klarna-dk": {
+            "verdi": 1,
+            "opptil": false,
+            "kilde": "https://www.klarna.com/dk/store/86a39aa6-5560-45d2-9f11-b0c22e202825/refurbed/pay-with-klarna/"
+          }
+        },
+        "domene": "refurbed.de",
+        "logo": "/logos/DK/refurbed.webp"
+      },
+      {
         "id": "revolutionrace",
         "navn": "RevolutionRace",
         "kategorier": [
@@ -20350,6 +20527,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-27"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/revolutionrace/019a5e2b-866b-702d-b295-e28101b5ba41"
           }
         },
@@ -20524,22 +20705,6 @@
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/scandihills-camping-outdoor/0189630f-d1ba-73c4-a797-b2d696ed9085"
           }
         }
-      },
-      {
-        "id": "scarosso",
-        "navn": "Scarosso",
-        "kategorier": [
-          "mote"
-        ],
-        "satser": {
-          "klarna-dk": {
-            "verdi": 3,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/dk/store/1673c5c6-428c-488f-9146-19f9300ebfa3/scarosso/pay-with-klarna/"
-          }
-        },
-        "domene": "scarosso.com",
-        "logo": "/logos/DK/scarosso.webp"
       },
       {
         "id": "selected",
@@ -21176,6 +21341,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 75,
+              "slutt": "2027-01-03"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/the-nap/0197e954-1582-7280-a406-34f3a6152288"
           }
         },
@@ -21471,6 +21640,24 @@
         "logo": "/logos/DK/vila.webp"
       },
       {
+        "id": "vinkoleskabet",
+        "navn": "Vinkøleskabet",
+        "kategorier": [
+          "elektronikk"
+        ],
+        "satser": {
+          "sas-online-shopping-dk": {
+            "verdi": 25,
+            "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-27"
+            },
+            "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/vinkoleskabet/018abc11-d276-70ea-b149-50ae4e0bd6bb"
+          }
+        }
+      },
+      {
         "id": "vistaprint",
         "navn": "Vistaprint",
         "kategorier": [
@@ -21698,6 +21885,10 @@
           "sas-online-shopping-dk": {
             "verdi": 50,
             "opptil": false,
+            "kampanje": {
+              "verdi": 100,
+              "slutt": "2027-01-03"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/yuaia-haircare/0190da78-6010-7279-97c9-f898f02027dd"
           }
         },
