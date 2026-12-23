@@ -62,7 +62,6 @@
     {
       "matches": [
         "*://*.24mx.com/*",
-        "*://*.24s.com/*",
         "*://*.aboutyou.dk/*",
         "*://*.aboutyou.se/*",
         "*://*.acer.com/*",
@@ -94,6 +93,7 @@
         "*://*.baseblu.com/*",
         "*://*.batteriexperten.com/*",
         "*://*.bemz.com/*",
+        "*://*.bernardellistores.com/*",
         "*://*.bianco.com/*",
         "*://*.bikbok.com/*",
         "*://*.bjornborg.com/*",

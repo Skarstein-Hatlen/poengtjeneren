@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-22",
+  "hentet": "2026-12-23",
   "land": {
     "NO": [
       {
@@ -2662,9 +2662,15 @@
         "id": "haglofs",
         "navn": "Haglöfs",
         "kategorier": [
-          "mote"
+          "mote",
+          "sport"
         ],
         "satser": {
+          "trumf": {
+            "verdi": 6.2,
+            "opptil": false,
+            "kilde": "https://trumfnetthandel.no/cashback/haglofs-trumf"
+          },
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
@@ -2692,15 +2698,9 @@
         "id": "harmankardon",
         "navn": "Harman Kardon",
         "kategorier": [
-          "elektronikk",
-          "hjem"
+          "elektronikk"
         ],
         "satser": {
-          "trumf": {
-            "verdi": 3.1,
-            "opptil": false,
-            "kilde": "https://trumfnetthandel.no/cashback/harman-kardon-trumf"
-          },
           "sas-online-shopping": {
             "verdi": 15,
             "opptil": false,
@@ -2930,6 +2930,10 @@
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/husqvarna/019d713b-929f-7136-98ba-83fb547332ef"
           },
           "klarna": {
@@ -3261,11 +3265,6 @@
           "elektronikk"
         ],
         "satser": {
-          "trumf": {
-            "verdi": 3.9,
-            "opptil": false,
-            "kilde": "https://trumfnetthandel.no/cashback/jbl-trumf"
-          },
           "sas-online-shopping": {
             "verdi": 25,
             "opptil": false,
@@ -8291,6 +8290,22 @@
         "logo": "/logos/SE/beredd.webp"
       },
       {
+        "id": "bernadellistore",
+        "navn": "Bernadelli Store",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "klarna-se": {
+            "verdi": 3.5,
+            "opptil": false,
+            "kilde": "https://www.klarna.com/se/store/6fd8aca6-e9d5-492e-8e7e-346f800c6c6d/bernadelli-store/pay-with-klarna/"
+          }
+        },
+        "domene": "bernardellistores.com",
+        "logo": "/logos/SE/bernadellistore.webp"
+      },
+      {
         "id": "bestcanvas",
         "navn": "Bestcanvas",
         "kategorier": [],
@@ -8543,7 +8558,8 @@
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/bonti-1/0189630f-f38d-7343-851a-bd249a8232cb"
           }
-        }
+        },
+        "logo": "/logos/SE/bonti.webp"
       },
       {
         "id": "boohoo",
@@ -10610,7 +10626,7 @@
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/harman-kardon/0189630e-44e6-7162-ae73-4bfd5722176c"
           }
         },
-        "logo": "/logos/NO/harmankardon.webp"
+        "logo": "/logos/SE/harmankardon.webp"
       },
       {
         "id": "hatstore",
@@ -10932,6 +10948,10 @@
           "sas-online-shopping-se": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/sv-SE/butiker/husqvarna/019d713b-929f-7136-98ba-83fb547332ef"
           },
           "klarna-se": {
@@ -16370,22 +16390,6 @@
         "logo": "/logos/DK/24mx.webp"
       },
       {
-        "id": "24s",
-        "navn": "24S",
-        "kategorier": [
-          "mote"
-        ],
-        "satser": {
-          "klarna-dk": {
-            "verdi": 2,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/dk/store/7e21c413-7c86-4fc1-ab69-9ce859975309/24s/pay-with-klarna/"
-          }
-        },
-        "domene": "24s.com",
-        "logo": "/logos/DK/24s.webp"
-      },
-      {
         "id": "aretrotale",
         "navn": "A Retro Tale",
         "kategorier": [
@@ -18309,7 +18313,7 @@
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/harman-kardon/0189630e-44e6-7162-ae73-4bfd5722176c"
           }
         },
-        "logo": "/logos/NO/harmankardon.webp"
+        "logo": "/logos/DK/harmankardon.webp"
       },
       {
         "id": "haveglad",
@@ -18539,6 +18543,10 @@
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
+            "kampanje": {
+              "verdi": 50,
+              "slutt": "2026-12-31"
+            },
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/husqvarna/019d713b-929f-7136-98ba-83fb547332ef"
           },
           "klarna-dk": {
@@ -20705,6 +20713,22 @@
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/scandihills-camping-outdoor/0189630f-d1ba-73c4-a797-b2d696ed9085"
           }
         }
+      },
+      {
+        "id": "scarosso",
+        "navn": "Scarosso",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "klarna-dk": {
+            "verdi": 3,
+            "opptil": false,
+            "kilde": "https://www.klarna.com/dk/store/1673c5c6-428c-488f-9146-19f9300ebfa3/scarosso/pay-with-klarna/"
+          }
+        },
+        "domene": "scarosso.com",
+        "logo": "/logos/DK/scarosso.webp"
       },
       {
         "id": "selected",
