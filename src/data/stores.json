@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-23",
+  "hentet": "2026-12-24",
   "land": {
     "NO": [
       {
@@ -16388,6 +16388,22 @@
         },
         "domene": "24mx.com",
         "logo": "/logos/DK/24mx.webp"
+      },
+      {
+        "id": "24s",
+        "navn": "24S",
+        "kategorier": [
+          "mote"
+        ],
+        "satser": {
+          "klarna-dk": {
+            "verdi": 2,
+            "opptil": false,
+            "kilde": "https://www.klarna.com/dk/store/7e21c413-7c86-4fc1-ab69-9ce859975309/24s/pay-with-klarna/"
+          }
+        },
+        "domene": "24s.com",
+        "logo": "/logos/DK/24s.webp"
       },
       {
         "id": "aretrotale",
