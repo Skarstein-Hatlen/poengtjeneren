@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-24",
+  "hentet": "2026-12-25",
   "land": {
     "NO": [
       {
@@ -2976,14 +2976,8 @@
             "verdi": 50,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/nb-NO/butikker/ilovedogs/0189630a-a54c-7011-8f33-054a1e130bfe"
-          },
-          "klarna": {
-            "verdi": 3,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/no/store/a6b000d8-2d25-499e-8cd4-9b1522da3f65/i-love-dogs/pay-with-klarna/"
           }
         },
-        "domene": "ilovedogs.no",
         "logo": "/logos/NO/ilovedogs.webp"
       },
       {
@@ -15558,22 +15552,6 @@
         "logo": "/logos/SE/understatement.webp"
       },
       {
-        "id": "uniqlo",
-        "navn": "Uniqlo",
-        "kategorier": [
-          "mote"
-        ],
-        "satser": {
-          "klarna-se": {
-            "verdi": 1,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/se/store/f1a56022-a84a-462c-97ac-dba56a1ca2bf/uniqlo/pay-with-klarna/"
-          }
-        },
-        "domene": "uniqlo.com",
-        "logo": "/logos/SE/uniqlo.webp"
-      },
-      {
         "id": "uppercut",
         "navn": "Uppercut",
         "kategorier": [
@@ -21543,22 +21521,6 @@
           }
         },
         "logo": "/logos/DK/understatement.webp"
-      },
-      {
-        "id": "uniqlo",
-        "navn": "Uniqlo",
-        "kategorier": [
-          "mote"
-        ],
-        "satser": {
-          "klarna-dk": {
-            "verdi": 1,
-            "opptil": false,
-            "kilde": "https://www.klarna.com/dk/store/6c70891b-ab0d-49a3-a065-cb3a98ca89be/uniqlo/pay-with-klarna/"
-          }
-        },
-        "domene": "uniqlo.com",
-        "logo": "/logos/DK/uniqlo.webp"
       },
       {
         "id": "urvaerket",
