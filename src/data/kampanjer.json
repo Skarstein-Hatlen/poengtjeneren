@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-25",
+  "hentet": "2026-12-27",
   "kampanjer": [
     {
       "id": "dk-sas-mastercard-premium-velkomst",
@@ -431,6 +431,19 @@
       "logo": "/logos/partnere/tre.webp"
     },
     {
+      "id": "tryg-dk-eurobonus",
+      "land": "DK",
+      "program": "eurobonus",
+      "partner": "Tryg",
+      "tittel": "Tryg",
+      "tekst": "Nye kunder. Flere forsikringer giver flere point.",
+      "verdi": 25000,
+      "enhet": "poeng",
+      "slutt": null,
+      "url": "https://tryg.dk/partner/eurobonus",
+      "logo": "/logos/partnere/tryg.webp"
+    },
+    {
       "id": "verisure-dk-eurobonus",
       "land": "DK",
       "program": "eurobonus",
@@ -821,19 +834,6 @@
       "logo": "/logos/kampanjer/sas-no-readly.webp"
     },
     {
-      "id": "sas-no-storytel-no",
-      "land": "NO",
-      "program": "sas-online-shopping",
-      "partner": "Storytel",
-      "tittel": "Storytel",
-      "tekst": "Via SAS Shopping · nye kunder",
-      "verdi": 250,
-      "enhet": "poeng",
-      "slutt": null,
-      "url": "https://onlineshopping.flysas.com/nb-NO/butikker/storytel-no/0189630c-97b2-70fc-b190-002eaed90291",
-      "logo": "/logos/kampanjer/sas-no-storytel-no.webp"
-    },
-    {
       "id": "sas-no-strim",
       "land": "NO",
       "program": "sas-online-shopping",
@@ -897,6 +897,19 @@
       "slutt": null,
       "url": "https://onlineshopping.flysas.com/nb-NO/butikker/xplora/0189630b-fef3-70b3-953f-1b0c8875ef34",
       "logo": "/logos/kampanjer/sas-no-xplora.webp"
+    },
+    {
+      "id": "storytel-trumf",
+      "land": "NO",
+      "program": "trumf",
+      "partner": "Storytel",
+      "tittel": "Storytel",
+      "tekst": "Velkomstgave til nye kunder: 100 kr i Trumf-bonus.",
+      "verdi": 100,
+      "enhet": "kr",
+      "slutt": null,
+      "url": "https://www.trumf.no/fordeler/storytel",
+      "logo": "/logos/kampanjer/storytel-trumf.webp"
     },
     {
       "id": "talkmore-trumf",

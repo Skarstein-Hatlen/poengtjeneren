@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-25",
+  "hentet": "2026-12-27",
   "land": {
     "NO": [
       {
@@ -459,7 +459,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 9.3,
+            "verdi": 10.1,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/avis-trumf-1"
           }
@@ -1008,7 +1008,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 9.3,
+            "verdi": 10.1,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/budget-trumf"
           }
@@ -1310,7 +1310,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 4.6,
+            "verdi": 7.8,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/db-trumf1"
           },
@@ -2023,7 +2023,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 3.1,
+            "verdi": 4,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/trumfexpedia-eu"
           }
@@ -2167,7 +2167,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 3.1,
+            "verdi": 3.9,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/fjord-line-trumf"
           },
@@ -2473,7 +2473,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.2,
+            "verdi": 7.8,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/getyourguide-trumf"
           },
@@ -2550,7 +2550,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 3.7,
+            "verdi": 4.5,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/go-nordic-cruiseline-trumf"
           },
@@ -2797,7 +2797,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 3.9,
+            "verdi": 5,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/holidu-trumf"
           }
@@ -2847,7 +2847,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 4.6,
+            "verdi": 10,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/trumfhotels-no"
           }
@@ -3698,7 +3698,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 3.9,
+            "verdi": 4.6,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/lastminute-trumf"
           }
@@ -5007,7 +5007,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 4.6,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/trumfoutnorth"
           },
@@ -5440,7 +5440,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 6.2,
+            "verdi": 7.8,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/trumfradissonhotels"
           }
@@ -5691,7 +5691,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 3.1,
+            "verdi": 6.2,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/scandic-hotels-trumf"
           }
@@ -5743,7 +5743,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 5.4,
+            "verdi": 7,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/sembo-trumf"
           }
@@ -7112,7 +7112,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 2.3,
+            "verdi": 5,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/vrbo-trumf"
           }
@@ -13463,7 +13463,7 @@
         ],
         "satser": {
           "klarna-se": {
-            "verdi": 4.5,
+            "verdi": 3.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/7df6f2a3-b28f-4288-8125-ec9f479b85ac/pinko/pay-with-klarna/"
           }
@@ -15491,7 +15491,7 @@
         ],
         "satser": {
           "klarna-se": {
-            "verdi": 4.5,
+            "verdi": 3.5,
             "opptil": false,
             "kilde": "https://www.klarna.com/se/store/d84efa32-ed98-4732-90c9-2bc00a20969d/twinset/pay-with-klarna/"
           }
