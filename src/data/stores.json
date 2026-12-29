@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-28",
+  "hentet": "2026-12-29",
   "land": {
     "NO": [
       {
@@ -1993,6 +1993,21 @@
         "logo": "/logos/NO/eurotoys.webp"
       },
       {
+        "id": "evoride",
+        "navn": "Evoride",
+        "kategorier": [
+          "sport"
+        ],
+        "satser": {
+          "trumf": {
+            "verdi": 7.8,
+            "opptil": false,
+            "kilde": "https://trumfnetthandel.no/cashback/evoride-trumf"
+          }
+        },
+        "logo": "/logos/NO/evoride.webp"
+      },
+      {
         "id": "expedia",
         "navn": "Expedia",
         "kategorier": [
@@ -2824,7 +2839,7 @@
         ],
         "satser": {
           "trumf": {
-            "verdi": 10,
+            "verdi": 4.6,
             "opptil": false,
             "kilde": "https://trumfnetthandel.no/cashback/trumfhotels-no"
           }
