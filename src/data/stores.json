@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-29",
+  "hentet": "2026-12-30",
   "land": {
     "NO": [
       {
@@ -3724,6 +3724,22 @@
           }
         },
         "logo": "/logos/NO/lego.webp"
+      },
+      {
+        "id": "legoshop",
+        "navn": "Lego Shop",
+        "kategorier": [
+          "underholdning"
+        ],
+        "satser": {
+          "klarna": {
+            "verdi": 3.5,
+            "opptil": true,
+            "kilde": "https://www.klarna.com/no/store/5cec3c44-2d57-42c1-be26-7137094e04c8/lego-shop/pay-with-klarna/"
+          }
+        },
+        "domene": "lego.com",
+        "logo": "/logos/NO/legoshop.webp"
       },
       {
         "id": "lekmer",
@@ -18781,15 +18797,22 @@
         "id": "lego",
         "navn": "LEGO",
         "kategorier": [
-          "barn"
+          "barn",
+          "underholdning"
         ],
         "satser": {
           "sas-online-shopping-dk": {
             "verdi": 25,
             "opptil": false,
             "kilde": "https://onlineshopping.flysas.com/da-DK/butikker/lego/01896310-5de4-71af-9cfa-190c9eebec97"
+          },
+          "klarna-dk": {
+            "verdi": 3.5,
+            "opptil": true,
+            "kilde": "https://www.klarna.com/dk/store/7d161f5b-50ed-42b2-9d0c-711f9dfe0c48/lego/pay-with-klarna/"
           }
         },
+        "domene": "lego.com",
         "logo": "/logos/DK/lego.webp"
       },
       {
