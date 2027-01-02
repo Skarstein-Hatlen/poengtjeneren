@@ -1,5 +1,5 @@
 {
-  "hentet": "2027-01-01",
+  "hentet": "2027-01-02",
   "land": {
     "NO": [
       {
@@ -2775,21 +2775,6 @@
           }
         },
         "logo": "/logos/NO/holdit.webp"
-      },
-      {
-        "id": "holidu",
-        "navn": "Holidu",
-        "kategorier": [
-          "reise"
-        ],
-        "satser": {
-          "trumf": {
-            "verdi": 5,
-            "opptil": false,
-            "kilde": "https://trumfnetthandel.no/cashback/holidu-trumf"
-          }
-        },
-        "logo": "/logos/NO/holidu.webp"
       },
       {
         "id": "holzweiler",
